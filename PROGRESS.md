@@ -57,6 +57,10 @@ This repository now mirrors the released runtime alongside the legacy `policy/` 
 - HF model repo (same runtime + weights + model card): https://huggingface.co/palontologist/found34-muscle-memory (mirror: https://huggingface.co/21givenchy/found34-muscle-memory)
 - HF live-flight dataset (31 episodes, frames + telemetry + MCAP + tools): https://huggingface.co/datasets/palontologist/found34-unibot-live-flights (mirror: https://huggingface.co/datasets/21givenchy/found34-unibot-live-flights)
 
+## New project: found34-assembly (contact-verified connector insertion)
+
+Solo high-value task experiment: existing PlugInEthernet/DisconnectEthernet engrams + deterministic contact/seated reflex (force/current signatures) for connector insertion. Repo: https://github.com/palontologist/found34-assembly — includes seated detector state machine, primitive graph, 2-week bench plan and metrics.
+
 ## New project: found34-signs (SpeechSign → Muscle Memory → Robot)
 
 Real-world test of the found 34 instinct layer: speech → sign-language pose (sign-mt `.pose`: body + both hands, 25 fps) → G1 upper-body joint engrams → robot. Repo: https://github.com/palontologist/found34-signs. See its README/docs for pipeline, constraints (1-DOF grippers, no non-manual markers), and roadmap.

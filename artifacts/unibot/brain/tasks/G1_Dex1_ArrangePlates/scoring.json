@@ -1,0 +1,38 @@
+{
+  "task": "G1_Dex1_ArrangePlates",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "place_plate_1_into_the_rack",
+      "name": "Place plate 1 into the rack",
+      "points": 34,
+      "order": 1,
+      "description": "Place plate 1 into the rack",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "place_plate_2_into_the_rack",
+      "name": "Place plate 2 into the rack",
+      "points": 33,
+      "order": 2,
+      "description": "Place plate 2 into the rack",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "place_plate_3_into_the_rack",
+      "name": "Place plate 3 into the rack",
+      "points": 33,
+      "order": 3,
+      "description": "Place plate 3 into the rack",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

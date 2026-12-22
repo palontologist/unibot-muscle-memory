@@ -1,0 +1,18 @@
+{
+  "task": "G1_Dex1_HangCup",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "hang_the_cup_on_the_marked_spot_on_the_cup_rack",
+      "name": "Hang the cup on the marked spot on the cup rack",
+      "points": 100,
+      "order": 1,
+      "description": "Hang the cup on the marked spot on the cup rack",
+      "hints": {
+        "heuristic": "phase_progress"
+      }
+    }
+  ]
+}

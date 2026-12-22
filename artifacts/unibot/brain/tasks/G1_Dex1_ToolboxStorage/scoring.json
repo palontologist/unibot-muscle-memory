@@ -1,0 +1,18 @@
+{
+  "task": "G1_Dex1_ToolboxStorage",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "store_all_the_tools_on_the_table_in_the_toolbox_",
+      "name": "Store all the tools on the table in the toolbox and lock the toolbox",
+      "points": 100,
+      "order": 1,
+      "description": "Store all the tools on the table in the toolbox and lock the toolbox",
+      "hints": {
+        "heuristic": "phase_progress"
+      }
+    }
+  ]
+}

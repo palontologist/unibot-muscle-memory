@@ -127,3 +127,18 @@ example/                   template env / validator (unmodified)
 2. The remaining 15 task datasets (~9.6 GB of proprio) for full 32-task coverage.
 3. `ee` control space (needs forward kinematics on the G1 URDF).
 4. Confidence-gated replanning, executing fewer chunk steps when the gate is low.
+---
+
+## 2026-12-22 update — Brain Router, vision phase engrams, closed-loop servo
+
+This section supersedes the proprio-only note above for the current generation.
+
+- **32-task Brain Router** under `python/unibot/` + `artifacts/unibot/brain/`: 3 phase engrams per task (`phase0_approach`, `phase1_grasp_and_lift`, `phase2_place_and_release`), vision patch encoder on retrained bundles (128px phase-0, 96px phase-1/2), language → task routing across all 32 challenge tasks.
+- **Grasp supervisor fixes:** calibration `close_cmd_max` scale (0.5 → task-specific, e.g. 3.0 for ColorArrangement), `gap_on` finally enforced in `contact.py`, stall ceiling 2.0 → 4.8, recovery/approach open command fixed (was 0.56, now task `open_cmd`), per-task `verified_frames=6`.
+- **Closed-loop ColorArrangement (T06):** HSV red/green/yellow block tracking, velocity-coasting occlusion prediction, workspace-calibrated slots (25/50/75% of detected tabletop span), bounded joint-space steering, release gating, regrasp + drift guard, explicit visual subgoals (`python/unibot/brain/color_servo.py`).
+- **Live T06 result (2026-12-22):** visual-gated 100/100 in 2 of 7 long runs, 60/100 in 4, 30/100 in 1; last full episode 60/100 (red rightmost ✓, green middle ✓, yellow leftmost in progress). The first run's heuristic scored 100/100 while visuals showed 0–30 — fixed with visual evidence gating.
+- **32-task audit:** 10 supervisors inert, 3 tasks with 0 verified holds, 6 width-scale mismatches, 9 percentile-segmented phase-label tasks, 13 blind phase-1/2 tasks — report in `docs/supervisor-audit-20261222.md`.
+- **Evidence:** `results/` (filmstrip, 8 fps video, flight JSONL) from the live slot; archive tooling in `scripts/`.
+- **HF release:** https://huggingface.co/palontologist/found34-muscle-memory
+
+See [PROGRESS.md](PROGRESS.md) for the full log and next steps.

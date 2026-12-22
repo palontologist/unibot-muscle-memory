@@ -1,0 +1,29 @@
+{
+  "robot": "g1_dex1",
+  "cameras": ["observation.images.cam_left_high"],
+  "workspace": {"type": "tabletop", "notes": "Conservative bounds; refine per setup"},
+  "tools": {
+    "left_gripper": {"name": "left_gripper", "type": "gripper", "joints": ["observation.state.left_gripper"], "min_width": 0.0, "max_width": 1.0, "max_force": 20.0, "actions": ["open", "close", "grasp", "release"]},
+    "right_gripper": {"name": "right_gripper", "type": "gripper", "joints": ["observation.state.right_gripper"], "min_width": 0.0, "max_width": 1.0, "max_force": 20.0, "actions": ["open", "close", "grasp", "release"]}
+  },
+  "primitives": {
+    "scan": {"name": "scan", "description": "Observe scene without contact", "params": {}, "preconditions": [], "postconditions": ["scene_updated"], "safety_class": "normal", "max_duration_s": 10.0},
+    "look_at": {"name": "look_at", "description": "Orient attention/camera target", "params": {"target": "object_id"}, "preconditions": ["target_known"], "postconditions": [], "safety_class": "normal", "max_duration_s": 3.0},
+    "home": {"name": "home", "description": "Return to safe pose", "params": {}, "preconditions": [], "postconditions": ["at_home"], "safety_class": "normal", "max_duration_s": 10.0},
+    "reach": {"name": "reach", "description": "Approach target", "params": {"target": "object_id", "hand": "left|right"}, "preconditions": ["target_visible"], "postconditions": ["near_target"], "safety_class": "cautious", "max_duration_s": 15.0},
+    "grasp": {"name": "grasp", "description": "Grasp target with selected gripper", "params": {"target": "object_id", "hand": "left|right"}, "preconditions": ["near_target"], "postconditions": ["held_or_recover"], "safety_class": "cautious", "max_duration_s": 10.0},
+    "lift": {"name": "lift", "description": "Lift held object", "params": {"hand": "left|right"}, "preconditions": ["held"], "postconditions": ["lifted"], "safety_class": "cautious", "max_duration_s": 10.0},
+    "place": {"name": "place", "description": "Place held object at target/location", "params": {"target": "location_id", "hand": "left|right"}, "preconditions": ["held"], "postconditions": ["placed_or_recover"], "safety_class": "cautious", "max_duration_s": 15.0},
+    "release": {"name": "release", "description": "Open gripper and release", "params": {"hand": "left|right"}, "preconditions": [], "postconditions": ["released"], "safety_class": "normal", "max_duration_s": 5.0},
+    "retract": {"name": "retract", "description": "Retract to safe pose", "params": {}, "preconditions": [], "postconditions": ["clear"], "safety_class": "normal", "max_duration_s": 10.0},
+    "wave": {"name": "wave", "description": "Expressive gesture/emote; no contact", "params": {"hand": "left|right"}, "preconditions": ["clear_workspace"], "postconditions": [], "safety_class": "restricted", "max_duration_s": 3.0},
+    "nod": {"name": "nod", "description": "Expressive acknowledgement emote", "params": {}, "preconditions": [], "postconditions": [], "safety_class": "restricted", "max_duration_s": 2.0}
+  },
+  "affordance_defaults": {
+    "graspable": ["scan", "look_at", "reach", "grasp", "lift", "place", "release"],
+    "container": ["scan", "look_at", "reach", "place", "open", "close"],
+    "surface": ["scan", "look_at", "place"],
+    "deformable": ["scan", "look_at", "reach", "grasp", "lift", "place"],
+    "unknown": ["scan", "look_at"]
+  }
+}

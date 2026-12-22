@@ -1,0 +1,39 @@
+{
+  "task": "G1_Dex1_PackPhone",
+  "total_points": 100,
+  "stages": [
+    {
+      "id": "place_tray_in_box",
+      "name": "Place the tray into the box",
+      "points": 30,
+      "order": 1,
+      "description": "Tray is placed into the box.",
+      "hints": {
+        "heuristic": "cycle_release",
+        "notes": "Without vision this is inferred from a completed grasp->release/place cycle; vision can confirm tray-in-box."
+      }
+    },
+    {
+      "id": "put_phone_on_tray",
+      "name": "Put the phone onto the tray",
+      "points": 30,
+      "order": 2,
+      "description": "Phone is placed onto the tray.",
+      "hints": {
+        "heuristic": "cycle_release",
+        "notes": "Inferred from next completed grasp->release/place cycle; vision can confirm phone-on-tray."
+      }
+    },
+    {
+      "id": "close_box",
+      "name": "Close the box",
+      "points": 40,
+      "order": 3,
+      "description": "Box is closed.",
+      "hints": {
+        "heuristic": "cycle_release",
+        "notes": "Inferred from final completed manipulation/release cycle; vision can confirm box closed."
+      }
+    }
+  ]
+}

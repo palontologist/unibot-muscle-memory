@@ -1,0 +1,38 @@
+{
+  "task": "G1_Dex1_ArrangeTestTubes",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "pick_up_test_tube_1_and_return_it_to_its_designa",
+      "name": "Pick up test tube 1 and return it to its designated spot in the rack",
+      "points": 34,
+      "order": 1,
+      "description": "Pick up test tube 1 and return it to its designated spot in the rack",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "pick_up_test_tube_2_and_return_it_to_its_designa",
+      "name": "Pick up test tube 2 and return it to its designated spot in the rack",
+      "points": 33,
+      "order": 2,
+      "description": "Pick up test tube 2 and return it to its designated spot in the rack",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "pick_up_test_tube_3_and_return_it_to_its_designa",
+      "name": "Pick up test tube 3 and return it to its designated spot in the rack",
+      "points": 33,
+      "order": 3,
+      "description": "Pick up test tube 3 and return it to its designated spot in the rack",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

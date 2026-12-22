@@ -1,0 +1,32 @@
+{
+  "task": "G1_Dex1_ZipUp",
+  "frame_count": 182,
+  "info": {
+    "episodes": 3,
+    "rich_episodes": 0,
+    "samples": 0,
+    "note": "rich samples require s16/a0 logs (enhanced recorder). Existing logs: add new episodes with updated build."
+  },
+  "sample_frames": [
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00000.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00001.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00002.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00003.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00004.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00005.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00006.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00007.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00008.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00009.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00010.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00011.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00012.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00013.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00014.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00015.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00016.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00017.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00018.png",
+    "/home/palontologist/dev/muscle-memory/artifacts/unibot/brain/flights/G1_Dex1_ZipUp/20261105T074635Z-frames/cam_left_high/t00019.png"
+  ]
+}

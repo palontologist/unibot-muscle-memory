@@ -1,0 +1,1361 @@
+{
+  "since": "2026-11-05T00:00:00Z",
+  "tasks": {
+    "G1_Dex1_ArrangeTestTubes": {
+      "episodes": 10,
+      "steps": 1873,
+      "holds": 0,
+      "releases": 0,
+      "max_phase": 0,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 0,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T070220Z-ep0001.jsonl",
+          "n": 207,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T070530Z-ep0002.jsonl",
+          "n": 202,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T071028Z-ep0003.jsonl",
+          "n": 204,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.6614939458675546,
+        "v": 0.6498789272343086,
+        "n": 40
+      }
+    },
+    "G1_Dex1_ColorArrangement": {
+      "episodes": 16,
+      "steps": 1919,
+      "holds": 0,
+      "releases": 0,
+      "max_phase": 0,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 0,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T062728Z-ep0001.jsonl",
+          "n": 202,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T063042Z-ep0002.jsonl",
+          "n": 200,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T063521Z-ep0003.jsonl",
+          "n": 198,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.4735454653274367,
+        "v": 0.6283246133870861,
+        "n": 40
+      }
+    },
+    "G1_Dex1_ConveyorSorting": {
+      "episodes": 8,
+      "steps": 427,
+      "holds": 0,
+      "releases": 0,
+      "max_phase": 2,
+      "reached_phase2": 1,
+      "verified_grasp_eps": 0,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T073618Z-ep0001.jsonl",
+          "n": 44,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T073714Z-ep0002.jsonl",
+          "n": 2,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T074856Z-ep0001.jsonl",
+          "n": 176,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.4883746994008832,
+        "v": 0.4211028747525355,
+        "n": 21
+      }
+    },
+    "G1_Dex1_DisconnectEthernet": {
+      "episodes": 18,
+      "steps": 1788,
+      "holds": 0,
+      "releases": 0,
+      "max_phase": 0,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 0,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T061336Z-ep0001.jsonl",
+          "n": 15,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T061358Z-ep0002.jsonl",
+          "n": 197,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T061722Z-ep0003.jsonl",
+          "n": 171,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.6987412462014838,
+        "v": 0.6704039019414072,
+        "n": 43
+      }
+    },
+    "G1_Dex1_OrganizeBookshelf": {
+      "episodes": 10,
+      "steps": 1783,
+      "holds": 3,
+      "releases": 328,
+      "max_phase": 2,
+      "reached_phase2": 3,
+      "verified_grasp_eps": 3,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T065710Z-ep0001.jsonl",
+          "n": 194,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T070022Z-ep0002.jsonl",
+          "n": 195,
+          "holds": 1,
+          "rels": 98,
+          "seq": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              96
+            ],
+            [
+              2,
+              97
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T070439Z-ep0003.jsonl",
+          "n": 192,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.259746416970458,
+        "v": 0.34717586156083624,
+        "n": 40
+      }
+    },
+    "G1_Dex1_OrganizeStationery": {
+      "episodes": 12,
+      "steps": 1756,
+      "holds": 0,
+      "releases": 0,
+      "max_phase": 0,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 0,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T071157Z-ep0001.jsonl",
+          "n": 91,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T071913Z-ep0001.jsonl",
+          "n": 119,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T072110Z-ep0002.jsonl",
+          "n": 7,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.4961863094094946,
+        "v": 0.7352381519182943,
+        "n": 40
+      }
+    },
+    "G1_Dex1_OrganizeTools": {
+      "episodes": 14,
+      "steps": 2089,
+      "holds": 7,
+      "releases": 0,
+      "max_phase": 2,
+      "reached_phase2": 3,
+      "verified_grasp_eps": 1,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T061217Z-ep0001.jsonl",
+          "n": 1,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T062058Z-ep0001.jsonl",
+          "n": 175,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T062415Z-ep0002.jsonl",
+          "n": 172,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.6487304300758432,
+        "v": 0.33161014461648475,
+        "n": 40
+      }
+    },
+    "G1_Dex1_PackBag": {
+      "episodes": 5,
+      "steps": 541,
+      "holds": 157,
+      "releases": 0,
+      "max_phase": 1,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 2,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T074237Z-ep0001.jsonl",
+          "n": 168,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T074513Z-ep0002.jsonl",
+          "n": 48,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T080207Z-ep0001.jsonl",
+          "n": 166,
+          "holds": 83,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              74
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.6929742508793398,
+        "v": 0.5683194197958779,
+        "n": 17
+      }
+    },
+    "G1_Dex1_PackDoll": {
+      "episodes": 13,
+      "steps": 1731,
+      "holds": 0,
+      "releases": 0,
+      "max_phase": 0,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 0,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T061817Z-ep0001.jsonl",
+          "n": 207,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T062420Z-ep0001.jsonl",
+          "n": 3,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T062433Z-ep0002.jsonl",
+          "n": 15,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.48808550686413704,
+        "v": 0.7295177692668636,
+        "n": 42
+      }
+    },
+    "G1_Dex1_PaperCupStacking": {
+      "episodes": 4,
+      "steps": 456,
+      "holds": 0,
+      "releases": 0,
+      "max_phase": 2,
+      "reached_phase2": 2,
+      "verified_grasp_eps": 0,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T074520Z-ep0001.jsonl",
+          "n": 137,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T080056Z-ep0001.jsonl",
+          "n": 158,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              74
+            ],
+            [
+              2,
+              124
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T080351Z-ep0002.jsonl",
+          "n": 159,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              74
+            ],
+            [
+              2,
+              124
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.5899297168814028,
+        "v": 0.7473830103090162,
+        "n": 13
+      }
+    },
+    "G1_Dex1_PickOutBatteries": {
+      "episodes": 12,
+      "steps": 1465,
+      "holds": 0,
+      "releases": 0,
+      "max_phase": 0,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 0,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T070132Z-ep0001.jsonl",
+          "n": 5,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T070146Z-ep0002.jsonl",
+          "n": 5,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T070229Z-ep0003.jsonl",
+          "n": 174,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.4962389656595648,
+        "v": 0.5496536906046565,
+        "n": 41
+      }
+    },
+    "G1_Dex1_PlacePhotoFrame": {
+      "episodes": 16,
+      "steps": 1679,
+      "holds": 0,
+      "releases": 0,
+      "max_phase": 0,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 0,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T062209Z-ep0001.jsonl",
+          "n": 7,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T062449Z-ep0001.jsonl",
+          "n": 5,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T062640Z-ep0001.jsonl",
+          "n": 24,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.6779620345100097,
+        "v": 0.5962052241435646,
+        "n": 43
+      }
+    },
+    "G1_Dex1_PlugCharger": {
+      "episodes": 10,
+      "steps": 1649,
+      "holds": 0,
+      "releases": 0,
+      "max_phase": 0,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 0,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T071208Z-ep0001.jsonl",
+          "n": 190,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T071509Z-ep0002.jsonl",
+          "n": 158,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T072032Z-ep0003.jsonl",
+          "n": 198,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.7104519146511896,
+        "v": 0.5418908094371426,
+        "n": 40
+      }
+    },
+    "G1_Dex1_PlugInEthernet": {
+      "episodes": 10,
+      "steps": 1533,
+      "holds": 0,
+      "releases": 0,
+      "max_phase": 0,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 0,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T070351Z-ep0001.jsonl",
+          "n": 146,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T070608Z-ep0002.jsonl",
+          "n": 124,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T070904Z-ep0003.jsonl",
+          "n": 105,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.640500567006016,
+        "v": 0.6904964025550508,
+        "n": 40
+      }
+    },
+    "G1_Dex1_PourOutMedicine": {
+      "episodes": 10,
+      "steps": 1475,
+      "holds": 0,
+      "releases": 0,
+      "max_phase": 0,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 0,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T071358Z-ep0001.jsonl",
+          "n": 198,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T071715Z-ep0002.jsonl",
+          "n": 187,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T072110Z-ep0003.jsonl",
+          "n": 189,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.5443089226355379,
+        "v": 0.6468539824530772,
+        "n": 40
+      }
+    },
+    "G1_Dex1_RemovePinnedNote": {
+      "episodes": 1,
+      "steps": 167,
+      "holds": 74,
+      "releases": 0,
+      "max_phase": 1,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 1,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T080604Z-ep0001.jsonl",
+          "n": 167,
+          "holds": 74,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              74
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.5474202827982548,
+        "v": 0.6767008578768988,
+        "n": 4
+      }
+    },
+    "G1_Dex1_StoreCups": {
+      "episodes": 3,
+      "steps": 251,
+      "holds": 28,
+      "releases": 0,
+      "max_phase": 1,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 1,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T080049Z-ep0001.jsonl",
+          "n": 64,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T080208Z-ep0002.jsonl",
+          "n": 78,
+          "holds": 28,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              50
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T080515Z-ep0003.jsonl",
+          "n": 109,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              74
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.5815117113702419,
+        "v": 0.6463243779867982,
+        "n": 12
+      }
+    },
+    "G1_Dex1_StoreEarphones": {
+      "episodes": 19,
+      "steps": 1733,
+      "holds": 0,
+      "releases": 0,
+      "max_phase": 0,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 0,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T061750Z-ep0001.jsonl",
+          "n": 204,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T062438Z-ep0001.jsonl",
+          "n": 2,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T062448Z-ep0002.jsonl",
+          "n": 200,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.599628299399843,
+        "v": 0.6806099925807039,
+        "n": 40
+      }
+    },
+    "G1_Dex1_StorePaddle": {
+      "episodes": 1,
+      "steps": 136,
+      "holds": 85,
+      "releases": 0,
+      "max_phase": 1,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 1,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T080605Z-ep0001.jsonl",
+          "n": 136,
+          "holds": 85,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              51
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.6364477849579291,
+        "v": 0.6607622109389735,
+        "n": 4
+      }
+    },
+    "G1_Dex1_SyringeWaterTransfer": {
+      "episodes": 11,
+      "steps": 699,
+      "holds": 0,
+      "releases": 0,
+      "max_phase": 0,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 0,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T062620Z-ep0001.jsonl",
+          "n": 14,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T063059Z-ep0001.jsonl",
+          "n": 2,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T063115Z-ep0002.jsonl",
+          "n": 128,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.61603395590044,
+        "v": 0.6333091039504567,
+        "n": 41
+      }
+    },
+    "G1_Dex1_ToolboxStorage": {
+      "episodes": 13,
+      "steps": 1760,
+      "holds": 263,
+      "releases": 133,
+      "max_phase": 2,
+      "reached_phase2": 2,
+      "verified_grasp_eps": 4,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T061920Z-ep0001.jsonl",
+          "n": 184,
+          "holds": 1,
+          "rels": 132,
+          "seq": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              51
+            ],
+            [
+              2,
+              52
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T062636Z-ep0001.jsonl",
+          "n": 2,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T062647Z-ep0002.jsonl",
+          "n": 180,
+          "holds": 135,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              45
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.48586706921586065,
+        "v": 0.7032862257516469,
+        "n": 43
+      }
+    },
+    "G1_Dex1_Unlock": {
+      "episodes": 10,
+      "steps": 1280,
+      "holds": 330,
+      "releases": 11,
+      "max_phase": 2,
+      "reached_phase2": 2,
+      "verified_grasp_eps": 9,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T070641Z-ep0001.jsonl",
+          "n": 204,
+          "holds": 134,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              70
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T070952Z-ep0002.jsonl",
+          "n": 125,
+          "holds": 5,
+          "rels": 6,
+          "seq": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              61
+            ],
+            [
+              0,
+              62
+            ],
+            [
+              1,
+              70
+            ],
+            [
+              0,
+              71
+            ],
+            [
+              1,
+              79
+            ],
+            [
+              0,
+              80
+            ],
+            [
+              1,
+              88
+            ],
+            [
+              0,
+              89
+            ],
+            [
+              1,
+              97
+            ],
+            [
+              0,
+              98
+            ],
+            [
+              2,
+              119
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T071314Z-ep0003.jsonl",
+          "n": 74,
+          "holds": 1,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              64
+            ],
+            [
+              0,
+              65
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.5635915864815195,
+        "v": 0.7089668829223743,
+        "n": 40
+      }
+    },
+    "G1_Dex1_ZipUp": {
+      "episodes": 3,
+      "steps": 366,
+      "holds": 0,
+      "releases": 0,
+      "max_phase": 2,
+      "reached_phase2": 2,
+      "verified_grasp_eps": 0,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T074635Z-ep0001.jsonl",
+          "n": 43,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T080118Z-ep0001.jsonl",
+          "n": 165,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              74
+            ],
+            [
+              2,
+              124
+            ],
+            [
+              0,
+              164
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T080431Z-ep0002.jsonl",
+          "n": 158,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              74
+            ],
+            [
+              2,
+              124
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.5182602874843483,
+        "v": 0.6480916526395463,
+        "n": 12
+      }
+    },
+    "unknown": {
+      "episodes": 12,
+      "steps": 60,
+      "holds": 0,
+      "releases": 0,
+      "max_phase": 0,
+      "reached_phase2": 0,
+      "verified_grasp_eps": 0,
+      "phase_seqs_sample": [
+        {
+          "ep": "20261105T050910Z-ep0001.jsonl",
+          "n": 5,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T051302Z-ep0001.jsonl",
+          "n": 5,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "ep": "20261105T051514Z-ep0001.jsonl",
+          "n": 5,
+          "holds": 0,
+          "rels": 0,
+          "seq": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "tasks_seen": [],
+      "visual_ref_centroid_cam_left_high": {
+        "u": 0.5,
+        "v": 0.5,
+        "n": 24
+      }
+    }
+  }
+}

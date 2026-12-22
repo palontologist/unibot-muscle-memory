@@ -1,0 +1,89 @@
+{
+  "task": "G1_Dex1_PackDoll",
+  "phrases": [
+    "Pack all the dolls into the bag, then place the bag upright in front of you.",
+    "Put all dolls into the bag and set the bag straight in front of you.",
+    "Fill the bag with all dolls then position the bag upright ahead of you.",
+    "Place every doll inside the bag and stand the bag up in front.",
+    "Stow all dolls into the bag and arrange the bag upright before you.",
+    "Pack all the dolls into the bag, then place the bag upright in front of you",
+    "PackDoll",
+    "Pack all the dolls into the bag.",
+    "Place the bag upright in front of you."
+  ],
+  "total_frames": 624447,
+  "total_episodes": 1060,
+  "grasp_cycles": 2588,
+  "cycles_per_episode": 2.44,
+  "dominant_hand": "right",
+  "hand_tally": {
+    "right": 855,
+    "none": 9,
+    "left": 196
+  },
+  "segment_methods": {
+    "contact": 1051,
+    "percentile": 9,
+    "thirds": 0
+  },
+  "calibration": {
+    "close_cmd_max": 0.5,
+    "gap_on": 0.15,
+    "left_held_width": 0.1844,
+    "left_held_width_iqr": 0.0284,
+    "left_width_repeatable": true,
+    "right_held_width": 0.2574,
+    "right_held_width_iqr": 0.2039,
+    "right_width_repeatable": false
+  },
+  "phases": [
+    {
+      "id": 0,
+      "name": "phase0_approach",
+      "sign_in": "PRE_CONTACT",
+      "sign_out": "CONTACT_VERIFIED",
+      "engram_file": "phase0_approach.pt",
+      "uses_vision": true,
+      "frames": 358126,
+      "description": "Aim and reach toward the target until gripper contact is verified. Uses the camera to localize the object.",
+      "metrics": {
+        "samples": 87766,
+        "val_huber": 0.03861,
+        "val_mae_rad": 0.09992,
+        "size_kb": 334.0
+      }
+    },
+    {
+      "id": 1,
+      "name": "phase1_grasp_and_lift",
+      "sign_in": "CONTACT_VERIFIED",
+      "sign_out": "PLACE_AND_RELEASE",
+      "engram_file": "phase1_grasp_and_lift.pt",
+      "uses_vision": true,
+      "frames": 156626,
+      "description": "Hold the verified object width, lift, and transport; opens the jaws at the end of the transport (the release command that triggers Phase 2).",
+      "metrics": {
+        "samples": 39489,
+        "val_huber": 0.04228,
+        "val_mae_rad": 0.10943,
+        "size_kb": 334.3
+      }
+    },
+    {
+      "id": 2,
+      "name": "phase2_place_and_release",
+      "sign_in": "PLACE_AND_RELEASE",
+      "sign_out": "DONE",
+      "engram_file": "phase2_place_and_release.pt",
+      "uses_vision": true,
+      "frames": 109695,
+      "description": "Release, retract, and complete; the router re-arms Phase 0 after a dwell timeout for the next sub-pick.",
+      "metrics": {
+        "samples": 27487,
+        "val_huber": 0.07892,
+        "val_mae_rad": 0.17112,
+        "size_kb": 334.5
+      }
+    }
+  ]
+}

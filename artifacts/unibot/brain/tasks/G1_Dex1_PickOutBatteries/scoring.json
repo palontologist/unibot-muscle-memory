@@ -1,0 +1,38 @@
+{
+  "task": "G1_Dex1_PickOutBatteries",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "pick_out_battery_1_without_grabbing_any_block",
+      "name": "Pick out battery 1 (without grabbing any block)",
+      "points": 34,
+      "order": 1,
+      "description": "Pick out battery 1 (without grabbing any block)",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "pick_out_battery_2_without_grabbing_any_block",
+      "name": "Pick out battery 2 (without grabbing any block)",
+      "points": 33,
+      "order": 2,
+      "description": "Pick out battery 2 (without grabbing any block)",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "pick_out_battery_3_without_grabbing_any_block",
+      "name": "Pick out battery 3 (without grabbing any block)",
+      "points": 33,
+      "order": 3,
+      "description": "Pick out battery 3 (without grabbing any block)",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

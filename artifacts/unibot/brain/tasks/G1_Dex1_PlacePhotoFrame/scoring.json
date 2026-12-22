@@ -1,0 +1,18 @@
+{
+  "task": "G1_Dex1_PlacePhotoFrame",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "open_the_photo_frame_and_place_it_on_the_table",
+      "name": "Open the photo frame and place it on the table",
+      "points": 100,
+      "order": 1,
+      "description": "Open the photo frame and place it on the table",
+      "hints": {
+        "heuristic": "phase_progress"
+      }
+    }
+  ]
+}

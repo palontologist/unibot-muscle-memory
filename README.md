@@ -1,4 +1,18 @@
-# UniBot-V1 Submission — muscle-memory-17t
+# found 34 — Muscle Memory (UniBot-V1)
+
+> **Latest release (2026-12-22):** this repo now carries the 32-task Brain Router + vision phase engrams + grasp supervisor + closed-loop ColorArrangement servo. See **[PROGRESS.md](PROGRESS.md)** for the full 2026-12-22 update, live T06 ColorArrangement results (100/100 best, 60/100 last), the 32-task supervisor audit (`docs/supervisor-audit-20261222.md`), and the new runtime under `python/unibot/`, `artifacts/unibot/`, `scripts/`, `results/`. Weights + model card are also on Hugging Face: **https://huggingface.co/palontologist/found34-muscle-memory**.
+>
+> **Quick start (new Brain Router):**
+> ```bash
+> export PYTHONPATH="$PWD/python:$PWD/third_party/unibot_submission"
+> UNIBOT_SUBMISSION_TOKEN=<token> UNIBOT_CONTROL_SPACE=joint python -m unibot.serve_brain 8765
+> ```
+>
+> The original `muscle-memory-17t` proprio-only submission (below) is kept as legacy.
+
+---
+
+# Legacy: UniBot-V1 Submission — muscle-memory-17t
 
 > **This repository is a submission built on the official UniBot-V1 template.**
 > Sections 1–6 below are the template's specification, unmodified, describing the

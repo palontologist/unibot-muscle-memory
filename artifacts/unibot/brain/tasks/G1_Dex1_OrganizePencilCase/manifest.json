@@ -1,0 +1,90 @@
+{
+  "task": "G1_Dex1_OrganizePencilCase",
+  "phrases": [
+    "Open the pencil case zipper, place all stationery items into the pencil case, and close the zipper.",
+    "Unzip the pencil case, put all the stationery on the desk inside, and zip it up.",
+    "Pull open the pencil pouch zipper, collect all stationery into the pouch, and zip it closed.",
+    "Open the pencil bag, store every stationery item on the table into it, then close the zipper.",
+    "Unzip the pencil case, gather all the stationery into it, and pull the zipper shut.",
+    "Open the pencil case zipper, place all stationery items into the pencil case, and close the zipper",
+    "OrganizePencilCase",
+    "Open the pencil case zipper",
+    "Put all stationery items into the pencil case",
+    "Close the zipper"
+  ],
+  "total_frames": 630494,
+  "total_episodes": 1024,
+  "grasp_cycles": 1125,
+  "cycles_per_episode": 1.1,
+  "dominant_hand": "left",
+  "hand_tally": {
+    "left": 995,
+    "right": 24,
+    "both": 5
+  },
+  "segment_methods": {
+    "contact": 1024,
+    "percentile": 0,
+    "thirds": 0
+  },
+  "calibration": {
+    "close_cmd_max": 0.5,
+    "gap_on": 0.15,
+    "left_held_width": 0.2147,
+    "left_held_width_iqr": 0.1071,
+    "left_width_repeatable": true,
+    "right_held_width": 0.7847,
+    "right_held_width_iqr": 0.6921,
+    "right_width_repeatable": false
+  },
+  "phases": [
+    {
+      "id": 0,
+      "name": "phase0_approach",
+      "sign_in": "PRE_CONTACT",
+      "sign_out": "CONTACT_VERIFIED",
+      "engram_file": "phase0_approach.pt",
+      "uses_vision": true,
+      "frames": 110760,
+      "description": "Aim and reach toward the target until gripper contact is verified. Uses the camera to localize the object.",
+      "metrics": {
+        "samples": 27249,
+        "val_huber": 0.15548,
+        "val_mae_rad": 0.21333,
+        "size_kb": 337.6
+      }
+    },
+    {
+      "id": 1,
+      "name": "phase1_grasp_and_lift",
+      "sign_in": "CONTACT_VERIFIED",
+      "sign_out": "PLACE_AND_RELEASE",
+      "engram_file": "phase1_grasp_and_lift.pt",
+      "uses_vision": false,
+      "frames": 487110,
+      "description": "Hold the verified object width, lift, and transport; opens the jaws at the end of the transport (the release command that triggers Phase 2).",
+      "metrics": {
+        "samples": 122163,
+        "val_huber": 0.04685,
+        "val_mae_rad": 0.09141,
+        "size_kb": 232.2
+      }
+    },
+    {
+      "id": 2,
+      "name": "phase2_place_and_release",
+      "sign_in": "PLACE_AND_RELEASE",
+      "sign_out": "DONE",
+      "engram_file": "phase2_place_and_release.pt",
+      "uses_vision": false,
+      "frames": 32624,
+      "description": "Release, retract, and complete; the router re-arms Phase 0 after a dwell timeout for the next sub-pick.",
+      "metrics": {
+        "samples": 6820,
+        "val_huber": 0.40153,
+        "val_mae_rad": 0.41939,
+        "size_kb": 232.3
+      }
+    }
+  ]
+}

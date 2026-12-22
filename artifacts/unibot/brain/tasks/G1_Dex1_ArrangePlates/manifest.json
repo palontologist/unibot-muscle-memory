@@ -1,0 +1,88 @@
+{
+  "task": "G1_Dex1_ArrangePlates",
+  "phrases": [
+    "Place the plates on the rack from right to left in the order of red, green, and blue.",
+    "Set plates on rack right to left as red, green, blue.",
+    "Lay plates on the shelf rightward to leftward in red green blue order.",
+    "Arrange plates right to left on rack following red, green, blue.",
+    "Position plates on rack right to left with sequence red, green, blue.",
+    "Place the plates on the rack from right to left in the order of red, green, and blue",
+    "ArrangePlates",
+    "Place plate 1 into the rack",
+    "Place plate 2 into the rack",
+    "Place plate 3 into the rack"
+  ],
+  "total_frames": 683859,
+  "total_episodes": 1069,
+  "grasp_cycles": 3942,
+  "cycles_per_episode": 3.69,
+  "dominant_hand": "right",
+  "hand_tally": {
+    "right": 939,
+    "left": 126,
+    "none": 4
+  },
+  "segment_methods": {
+    "contact": 1065,
+    "percentile": 4,
+    "thirds": 0
+  },
+  "calibration": {
+    "close_cmd_max": 0.5,
+    "gap_on": 0.15,
+    "left_held_width": 0.1738,
+    "left_held_width_iqr": 0.0624,
+    "left_width_repeatable": true,
+    "right_held_width": 0.1846,
+    "right_held_width_iqr": 0.0451,
+    "right_width_repeatable": true
+  },
+  "phases": [
+    {
+      "id": 0,
+      "name": "phase0_approach",
+      "sign_in": "PRE_CONTACT",
+      "sign_out": "CONTACT_VERIFIED",
+      "engram_file": "phase0_approach.pt",
+      "uses_vision": true,
+      "frames": 335897,
+      "description": "Aim and reach toward the target until gripper contact is verified. Uses the camera to localize the object.",
+      "metrics": {
+        "skipped": true,
+        "reason": "vision engram preserved"
+      }
+    },
+    {
+      "id": 1,
+      "name": "phase1_grasp_and_lift",
+      "sign_in": "CONTACT_VERIFIED",
+      "sign_out": "PLACE_AND_RELEASE",
+      "engram_file": "phase1_grasp_and_lift.pt",
+      "uses_vision": true,
+      "frames": 211840,
+      "description": "Hold the verified object width, lift, and transport; opens the jaws at the end of the transport (the release command that triggers Phase 2).",
+      "metrics": {
+        "samples": 53357,
+        "val_huber": 0.09208,
+        "val_mae_rad": 0.14186,
+        "size_kb": 334.3
+      }
+    },
+    {
+      "id": 2,
+      "name": "phase2_place_and_release",
+      "sign_in": "PLACE_AND_RELEASE",
+      "sign_out": "DONE",
+      "engram_file": "phase2_place_and_release.pt",
+      "uses_vision": true,
+      "frames": 136122,
+      "description": "Release, retract, and complete; the router re-arms Phase 0 after a dwell timeout for the next sub-pick.",
+      "metrics": {
+        "samples": 33842,
+        "val_huber": 0.12175,
+        "val_mae_rad": 0.20867,
+        "size_kb": 334.5
+      }
+    }
+  ]
+}

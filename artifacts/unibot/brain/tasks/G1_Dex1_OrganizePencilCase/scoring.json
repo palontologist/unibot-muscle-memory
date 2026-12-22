@@ -1,0 +1,18 @@
+{
+  "task": "G1_Dex1_OrganizePencilCase",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "open_the_pencil_case_zipper_place_all_stationery",
+      "name": "Open the pencil case zipper, place all stationery items into the pencil case, and close the zipper",
+      "points": 100,
+      "order": 1,
+      "description": "Open the pencil case zipper, place all stationery items into the pencil case, and close the zipper",
+      "hints": {
+        "heuristic": "phase_progress"
+      }
+    }
+  ]
+}

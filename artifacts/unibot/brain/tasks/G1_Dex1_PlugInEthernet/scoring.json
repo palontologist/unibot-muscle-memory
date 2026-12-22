@@ -1,0 +1,68 @@
+{
+  "task": "G1_Dex1_PlugInEthernet",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "plug_the_ethernet_cable_into_the_network_port",
+      "name": "Plug the Ethernet cable into the network port",
+      "points": 17,
+      "order": 1,
+      "description": "Plug the Ethernet cable into the network port",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "insert_the_network_cable_into_the_port_jack",
+      "name": "Insert the network cable into the port jack",
+      "points": 17,
+      "order": 2,
+      "description": "Insert the network cable into the port jack",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "push_the_network_cable_into_the_network_port",
+      "name": "Push the network cable into the network port",
+      "points": 17,
+      "order": 3,
+      "description": "Push the network cable into the network port",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "grab_the_ethernet_cable",
+      "name": "Grab the ethernet cable",
+      "points": 17,
+      "order": 4,
+      "description": "Grab the ethernet cable",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "hold_the_network_port",
+      "name": "Hold the network port",
+      "points": 16,
+      "order": 5,
+      "description": "Hold the network port",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "plug_the_cable_into_the_network_port",
+      "name": "Plug the cable into the network port",
+      "points": 16,
+      "order": 6,
+      "description": "Plug the cable into the network port",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

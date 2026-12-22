@@ -1,0 +1,28 @@
+{
+  "task": "G1_Dex1_StoreEarphones",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "set_earbuds_in_charging_case_then_put_case_insid",
+      "name": "Set earbuds in charging case then put case inside storage box",
+      "points": 50,
+      "order": 1,
+      "description": "Set earbuds in charging case then put case inside storage box",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "put_earbuds_inside_charge_case_then_stow_case_in",
+      "name": "Put earbuds inside charge case then stow case in storage box",
+      "points": 50,
+      "order": 2,
+      "description": "Put earbuds inside charge case then stow case in storage box",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

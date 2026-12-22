@@ -1,0 +1,91 @@
+{
+  "task": "G1_Dex1_StoreEarphones",
+  "phrases": [
+    "Place the earphones into the charging case and put the case into the storage box.",
+    "Set earbuds in charging case then put case inside storage box.",
+    "Lay earphones into charge case and store case in container box.",
+    "Insert earphones into charging case and place case in storage box.",
+    "Put earbuds inside charge case then stow case in storage box.",
+    "Place the earphones into the charging case and put the case into the storage box",
+    "StoreEarphones",
+    "Grab the earphone case",
+    "Put the left earphone into the case",
+    "Put the right earphone into the case",
+    "Close the earphone case lid and put the case into the storage box"
+  ],
+  "total_frames": 709077,
+  "total_episodes": 982,
+  "grasp_cycles": 2120,
+  "cycles_per_episode": 2.16,
+  "dominant_hand": "none",
+  "hand_tally": {
+    "none": 638,
+    "right": 341,
+    "left": 3
+  },
+  "segment_methods": {
+    "contact": 342,
+    "percentile": 640,
+    "thirds": 0
+  },
+  "calibration": {
+    "close_cmd_max": 0.5,
+    "gap_on": 0.15,
+    "left_held_width": 0.3378,
+    "left_held_width_iqr": 0.1287,
+    "left_width_repeatable": false,
+    "right_held_width": 0.8135,
+    "right_held_width_iqr": 0.0518,
+    "right_width_repeatable": true
+  },
+  "phases": [
+    {
+      "id": 0,
+      "name": "phase0_approach",
+      "sign_in": "PRE_CONTACT",
+      "sign_out": "CONTACT_VERIFIED",
+      "engram_file": "phase0_approach.pt",
+      "uses_vision": true,
+      "frames": 461602,
+      "description": "Aim and reach toward the target until gripper contact is verified. Uses the camera to localize the object.",
+      "metrics": {
+        "samples": 114252,
+        "val_huber": 0.04931,
+        "val_mae_rad": 0.10016,
+        "size_kb": 334.1
+      }
+    },
+    {
+      "id": 1,
+      "name": "phase1_grasp_and_lift",
+      "sign_in": "CONTACT_VERIFIED",
+      "sign_out": "PLACE_AND_RELEASE",
+      "engram_file": "phase1_grasp_and_lift.pt",
+      "uses_vision": true,
+      "frames": 182349,
+      "description": "Hold the verified object width, lift, and transport; opens the jaws at the end of the transport (the release command that triggers Phase 2).",
+      "metrics": {
+        "samples": 45036,
+        "val_huber": 0.0336,
+        "val_mae_rad": 0.08342,
+        "size_kb": 334.3
+      }
+    },
+    {
+      "id": 2,
+      "name": "phase2_place_and_release",
+      "sign_in": "PLACE_AND_RELEASE",
+      "sign_out": "DONE",
+      "engram_file": "phase2_place_and_release.pt",
+      "uses_vision": true,
+      "frames": 65126,
+      "description": "Release, retract, and complete; the router re-arms Phase 0 after a dwell timeout for the next sub-pick.",
+      "metrics": {
+        "samples": 16779,
+        "val_huber": 0.09562,
+        "val_mae_rad": 0.17496,
+        "size_kb": 334.5
+      }
+    }
+  ]
+}

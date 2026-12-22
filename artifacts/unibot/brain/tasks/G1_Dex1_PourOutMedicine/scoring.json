@@ -1,0 +1,68 @@
+{
+  "task": "G1_Dex1_PourOutMedicine",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "unscrew_the_bottle_cap_and_pour_the_medicine_fro",
+      "name": "Unscrew the bottle cap and pour the medicine from the bottle into the container",
+      "points": 17,
+      "order": 1,
+      "description": "Unscrew the bottle cap and pour the medicine from the bottle into the container",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "twist_off_the_cap_and_pour_medicine_from_bottle_",
+      "name": "Twist off the cap and pour medicine from bottle into the box",
+      "points": 17,
+      "order": 2,
+      "description": "Twist off the cap and pour medicine from bottle into the box",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "remove_the_bottle_lid_and_empty_medicine_into_th",
+      "name": "Remove the bottle lid and empty medicine into the container",
+      "points": 17,
+      "order": 3,
+      "description": "Remove the bottle lid and empty medicine into the container",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "twist_open_the_cap_and_transfer_medicine_to_the_",
+      "name": "Twist open the cap and transfer medicine to the container",
+      "points": 17,
+      "order": 4,
+      "description": "Twist open the cap and transfer medicine to the container",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "open_the_pill_bottle_cap",
+      "name": "Open the pill bottle cap",
+      "points": 16,
+      "order": 5,
+      "description": "Open the pill bottle cap",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "pour_out_the_medicine",
+      "name": "Pour out the medicine",
+      "points": 16,
+      "order": 6,
+      "description": "Pour out the medicine",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

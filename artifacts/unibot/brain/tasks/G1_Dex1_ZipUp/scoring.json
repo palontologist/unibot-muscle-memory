@@ -1,0 +1,58 @@
+{
+  "task": "G1_Dex1_ZipUp",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "straighten_the_storage_pouch_and_zip_it_up",
+      "name": "Straighten the storage pouch and zip it up",
+      "points": 20,
+      "order": 1,
+      "description": "Straighten the storage pouch and zip it up",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "align_the_storage_bag_and_close_its_zipper",
+      "name": "Align the storage bag and close its zipper",
+      "points": 20,
+      "order": 2,
+      "description": "Align the storage bag and close its zipper",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "adjust_the_storage_pouch_straight_and_pull_the_z",
+      "name": "Adjust the storage pouch straight and pull the zipper closed",
+      "points": 20,
+      "order": 3,
+      "description": "Adjust the storage pouch straight and pull the zipper closed",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "straighten_the_pouch",
+      "name": "Straighten the pouch",
+      "points": 20,
+      "order": 4,
+      "description": "Straighten the pouch",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "zip_up_the_pouch",
+      "name": "Zip up the pouch",
+      "points": 20,
+      "order": 5,
+      "description": "Zip up the pouch",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

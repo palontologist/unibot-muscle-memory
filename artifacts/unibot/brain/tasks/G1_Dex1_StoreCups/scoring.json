@@ -1,0 +1,38 @@
+{
+  "task": "G1_Dex1_StoreCups",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "place_paper_cup_1_into_the_rack",
+      "name": "Place paper cup 1 into the rack",
+      "points": 34,
+      "order": 1,
+      "description": "Place paper cup 1 into the rack",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "place_paper_cup_2_into_the_rack",
+      "name": "Place paper cup 2 into the rack",
+      "points": 33,
+      "order": 2,
+      "description": "Place paper cup 2 into the rack",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "place_paper_cup_3_into_the_rack",
+      "name": "Place paper cup 3 into the rack",
+      "points": 33,
+      "order": 3,
+      "description": "Place paper cup 3 into the rack",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "tasks": {
+    "G1_Dex1_ArrangePlates": {
+      "difficulty": "Easy",
+      "en_name": "ArrangePlates",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_ArrangePlates/manifest.json",
+      "phrases": [
+        "Place the plates on the rack from right to left in the order of red, green, and blue",
+        "ArrangePlates",
+        "Place plate 1 into the rack",
+        "Place plate 2 into the rack",
+        "Place plate 3 into the rack",
+        "Place the plates on the rack from right to left in the order of red, green, and blue.",
+        "Set plates on rack right to left as red, green, blue.",
+        "Lay plates on the shelf rightward to leftward in red green blue order.",
+        "Arrange plates right to left on rack following red, green, blue.",
+        "Position plates on rack right to left with sequence red, green, blue."
+      ],
+      "slug": "clear_plates",
+      "task_dir": "tasks/G1_Dex1_ArrangePlates",
+      "task_id": "T21"
+    },
+    "G1_Dex1_ArrangeTestTubes": {
+      "difficulty": "Easy",
+      "en_name": "ArrangeTestTubes",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_ArrangeTestTubes/manifest.json",
+      "phrases": [
+        "Place the test tubes neatly back into the test tube rack",
+        "ArrangeTestTubes",
+        "Pick up test tube 1 and return it to its designated spot in the rack",
+        "Pick up test tube 2 and return it to its designated spot in the rack",
+        "Pick up test tube 3 and return it to its designated spot in the rack",
+        "Place the test tubes neatly back into the test tube rack.",
+        "Put test tubes tidily back on the tube rack.",
+        "Set test tubes neatly into the test tube holder again.",
+        "Lay test tubes orderly back to the test tube rack.",
+        "Return test tubes neatly into their rack."
+      ],
+      "slug": "organize_test_cube",
+      "task_dir": "tasks/G1_Dex1_ArrangeTestTubes",
+      "task_id": "T13"
+    },
+    "G1_Dex1_ColorArrangement": {
+      "difficulty": "Easy",
+      "en_name": "ColorArrangement",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_ColorArrangement/manifest.json",
+      "phrases": [
+        "Arrange the blocks from right to left in the order: red, green, yellow",
+        "ColorArrangement",
+        "Place the red block in the rightmost position",
+        "Place the green block in the middle position",
+        "Place the yellow block in the leftmost position",
+        "Arrange the blocks from right to left in the order: red, green, yellow.",
+        "Line up blocks right to left following red, green, yellow order.",
+        "Set blocks from right to left as red, green, yellow.",
+        "Organize blocks rightward to leftward in red, green, yellow sequence.",
+        "Place blocks right to left with the sequence red, green, yellow.",
+        "color arrangement",
+        "color_arrangement",
+        "T06",
+        "Color Arrangement"
+      ],
+      "slug": "color_arrangement",
+      "task_dir": "tasks/G1_Dex1_ColorArrangement",
+      "task_id": "T06"
+    },
+    "G1_Dex1_ConveyorSorting": {
+      "difficulty": "Medium",
+      "en_name": "ConveyorSorting",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_ConveyorSorting/manifest.json",
+      "phrases": [
+        "Pick up the food items moving on the conveyor belt and sort them onto the rack on the right by category",
+        "ConveyorSorting",
+        "Grab the food item on the conveyor belt",
+        "Place it at the position corresponding to its category on the rack",
+        "Pick up the food items moving on the conveyor belt and sort them onto the rack on the right by category.",
+        "Grab moving food on conveyor and sort to right rack by type.",
+        "Retrieve food from running conveyor and categorize on right shelf.",
+        "Take food items on conveyor and separate onto right rack by category.",
+        "Collect moving food goods and sort them to the right rack by kind."
+      ],
+      "slug": "sort_food_conveyor",
+      "task_dir": "tasks/G1_Dex1_ConveyorSorting",
+      "task_id": "T24"
+    },
+    "G1_Dex1_DisconnectEthernet": {
+      "difficulty": "Hard",
+      "en_name": "DisconnectEthernet",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_DisconnectEthernet/manifest.json",
+      "phrases": [
+        "Unplug the Ethernet cable from the network port",
+        "DisconnectEthernet",
+        "Hold the network port, then grip the Ethernet cable",
+        "Unplug the Ethernet cable",
+        "Unplug the Ethernet cable from the network port.",
+        "Pull the Ethernet cable out of the network port.",
+        "Disconnect the Ethernet cable from the port.",
+        "Take the Ethernet cable out of the network jack.",
+        "Detach the network cable from the port."
+      ],
+      "slug": "disconnect_ethernet",
+      "task_dir": "tasks/G1_Dex1_DisconnectEthernet",
+      "task_id": "T05"
+    },
+    "G1_Dex1_FoldTowel": {
+      "difficulty": "Hard",
+      "en_name": "FoldTowel",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_FoldTowel/manifest.json",
+      "phrases": [
+        "Fold the towel neatly and place it aside",
+        "FoldTowel",
+        "Straighten the towel",
+        "Fold it in half top to bottom once",
+        "Grab the left side and fold once",
+        "Grab the right side and fold once",
+        "Fold and set it aside",
+        "Fold the towel neatly and place it aside.",
+        "Fold the towel tidily and set it to the side.",
+        "Crease the towel neatly and lay it aside.",
+        "Fold the towel orderly and put it off to the side.",
+        "Neatly fold the towel and position it beside."
+      ],
+      "slug": "fold_towel",
+      "task_dir": "tasks/G1_Dex1_FoldTowel",
+      "task_id": "T16"
+    },
+    "G1_Dex1_FruitCollection": {
+      "difficulty": "Easy",
+      "en_name": "FruitCollection",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_FruitCollection/manifest.json",
+      "phrases": [
+        "Put all the fruits into the fruit basket",
+        "FruitCollection",
+        "Grab fruit 1 and put it into the basket",
+        "Grab fruit 2 and put it into the basket",
+        "Put all the fruits into the fruit basket.",
+        "Place all fruits inside the fruit basket.",
+        "Collect all fruits and put them into the fruit basket.",
+        "Put every fruit into the fruit basket.",
+        "Gather all fruits into the fruit basket."
+      ],
+      "slug": "fruit_basket_collection",
+      "task_dir": "tasks/G1_Dex1_FruitCollection",
+      "task_id": "T02"
+    },
+    "G1_Dex1_FruitSorting": {
+      "difficulty": "Easy",
+      "en_name": "FruitSorting",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_FruitSorting/manifest.json",
+      "phrases": [
+        "Place each fruit onto the plate with the matching color",
+        "FruitSorting",
+        "Grab fruit 1 and place it onto the plate with the matching color",
+        "Grab fruit 2 and place it onto the plate with the matching color",
+        "Grab fruit 3 and place it onto the plate with the matching color",
+        "Place each fruit onto the plate with the matching color.",
+        "Put every fruit on the plate that matches its color.",
+        "Set each fruit on the corresponding colored plate.",
+        "Lay each fruit onto its color-matched plate.",
+        "Put fruits on plates with the same color respectively."
+      ],
+      "slug": "sort_fruit",
+      "task_dir": "tasks/G1_Dex1_FruitSorting",
+      "task_id": "T04"
+    },
+    "G1_Dex1_HangCup": {
+      "difficulty": "Easy",
+      "en_name": "HangCup",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_HangCup/manifest.json",
+      "phrases": [
+        "Hang the cup on the marked spot on the cup rack",
+        "HangCup",
+        "Grab the cup handle",
+        "Hang it on the marked spot on the rack",
+        "Hang the cup on the marked spot on the cup rack.",
+        "Hang the cup on the marked position of the cup rack.",
+        "Hook the cup onto the marked spot of the cup rack.",
+        "Hang the cup at the marked place on the cup rack.",
+        "Hook the cup on the marked position on the cup rack."
+      ],
+      "slug": "hang_the_cup",
+      "task_dir": "tasks/G1_Dex1_HangCup",
+      "task_id": "T01"
+    },
+    "G1_Dex1_OrganizeBookshelf": {
+      "difficulty": "Easy",
+      "en_name": "OrganizeBookshelf",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_OrganizeBookshelf/manifest.json",
+      "phrases": [
+        "Put the top book onto the bookshelf",
+        "OrganizeBookshelf",
+        "Grab the book and pick it up",
+        "Place it on the bookshelf",
+        "Put the top book onto the bookshelf.",
+        "Set the uppermost book on the bookshelf.",
+        "Place the book on top onto the bookshelf.",
+        "Lay the top book on the shelf.",
+        "Position the uppermost book onto the bookshelf."
+      ],
+      "slug": "organize_bookshelf",
+      "task_dir": "tasks/G1_Dex1_OrganizeBookshelf",
+      "task_id": "T08"
+    },
+    "G1_Dex1_OrganizePencilCase": {
+      "difficulty": "Medium",
+      "en_name": "OrganizePencilCase",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_OrganizePencilCase/manifest.json",
+      "phrases": [
+        "Open the pencil case zipper, place all stationery items into the pencil case, and close the zipper",
+        "OrganizePencilCase",
+        "Open the pencil case zipper",
+        "Put all stationery items into the pencil case",
+        "Close the zipper",
+        "Open the pencil case zipper, place all stationery items into the pencil case, and close the zipper.",
+        "Unzip the pencil case, put all the stationery on the desk inside, and zip it up.",
+        "Pull open the pencil pouch zipper, collect all stationery into the pouch, and zip it closed.",
+        "Open the pencil bag, store every stationery item on the table into it, then close the zipper.",
+        "Unzip the pencil case, gather all the stationery into it, and pull the zipper shut."
+      ],
+      "slug": "pencil_case",
+      "task_dir": "tasks/G1_Dex1_OrganizePencilCase",
+      "task_id": "T31"
+    },
+    "G1_Dex1_OrganizeStationery": {
+      "difficulty": "Easy",
+      "en_name": "OrganizeStationery",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_OrganizeStationery/manifest.json",
+      "phrases": [
+        "Put the stationery into the pencil case",
+        "OrganizeStationery",
+        "Straighten the pencil case",
+        "Put stationery 1 into the case",
+        "Put stationery 2 into the case",
+        "Put stationery 3 into the case",
+        "Close the pencil case"
+      ],
+      "slug": "organize_stationery",
+      "task_dir": "tasks/G1_Dex1_OrganizeStationery",
+      "task_id": "T17"
+    },
+    "G1_Dex1_OrganizeTools": {
+      "difficulty": "Medium",
+      "en_name": "OrganizeTools",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_OrganizeTools/manifest.json",
+      "phrases": [
+        "Place the tools onto the tool rack from right to left",
+        "OrganizeTools",
+        "Grab tool 1 and return it to the rack",
+        "Grab tool 2 and return it to the rack",
+        "Grab tool 3 and return it to the rack",
+        "Grab tool 4 and return it to the rack",
+        "Place the tools onto the tool rack from right to left.",
+        "Set tools on the tool rack in right-to-left order.",
+        "Lay tools on the rack starting from right to left.",
+        "Arrange tools rightward to leftward on the tool rack.",
+        "Position tools on the rack from right towards left."
+      ],
+      "slug": "organize_tools",
+      "task_dir": "tasks/G1_Dex1_OrganizeTools",
+      "task_id": "T15"
+    },
+    "G1_Dex1_PackBag": {
+      "difficulty": "Medium",
+      "en_name": "PackBag",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_PackBag/manifest.json",
+      "phrases": [
+        "Put the pencil case into the backpack and zip it up",
+        "PackBag",
+        "Grab the pencil case",
+        "Grab the backpack and pull it over",
+        "Put the pencil case into the backpack",
+        "Zip up the backpack",
+        "Put the pencil case into the backpack and zip it up.",
+        "Place the pencil box inside the backpack and close the zipper.",
+        "Set the pencil case into the bag and zip it closed.",
+        "Lay the pencil case in the backpack and pull the zipper shut.",
+        "Insert pencil case into backpack and zip the bag."
+      ],
+      "slug": "pack_bag",
+      "task_dir": "tasks/G1_Dex1_PackBag",
+      "task_id": "T18"
+    },
+    "G1_Dex1_PackDoll": {
+      "difficulty": "Easy",
+      "en_name": "PackDoll",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_PackDoll/manifest.json",
+      "phrases": [
+        "Pack all the dolls into the bag, then place the bag upright in front of you",
+        "PackDoll",
+        "Pack all the dolls into the bag.",
+        "Place the bag upright in front of you.",
+        "Pack all the dolls into the bag, then place the bag upright in front of you.",
+        "Put all dolls into the bag and set the bag straight in front of you.",
+        "Fill the bag with all dolls then position the bag upright ahead of you.",
+        "Place every doll inside the bag and stand the bag up in front.",
+        "Stow all dolls into the bag and arrange the bag upright before you."
+      ],
+      "slug": "pack_the_doll",
+      "task_dir": "tasks/G1_Dex1_PackDoll",
+      "task_id": "T03"
+    },
+    "G1_Dex1_PackPhone": {
+      "difficulty": "Hard",
+      "en_name": "PackPhone",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_PackPhone/manifest.json",
+      "phrases": [
+        "Pack the phone into its packaging box",
+        "PackPhone",
+        "Place the tray into the box",
+        "Put the phone onto the tray",
+        "Close the box",
+        "Pack the phone into its packaging box.",
+        "Place the cellphone inside its original box.",
+        "Set the mobile phone into its packaging case.",
+        "Lay the phone into its packing box.",
+        "Put the cellphone into its product box."
+      ],
+      "slug": "pack_iphone",
+      "task_dir": "tasks/G1_Dex1_PackPhone",
+      "task_id": "T29"
+    },
+    "G1_Dex1_PaperCupStacking": {
+      "difficulty": "Easy",
+      "en_name": "PaperCupStacking",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_PaperCupStacking/manifest.json",
+      "phrases": [
+        "Stack the paper cups in front of you with two on the bottom and one on top",
+        "PaperCupStacking",
+        "Place paper cup 1 in the middle",
+        "Place paper cup 2 next to cup 1",
+        "Place paper cup 3 on top of cups 1 and 2",
+        "Stack the paper cups in front of you with two on the bottom and one on top.",
+        "Pile paper cups in front with two below and one above.",
+        "Layer paper cups ahead of you: two at bottom, one on top.",
+        "Set stacked paper cups forward, two underneath one cup.",
+        "Make a stack of cups in front, two base and one top."
+      ],
+      "slug": "paper_cup_stacking",
+      "task_dir": "tasks/G1_Dex1_PaperCupStacking",
+      "task_id": "T20"
+    },
+    "G1_Dex1_PickOutBatteries": {
+      "difficulty": "Medium",
+      "en_name": "PickOutBatteries",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_PickOutBatteries/manifest.json",
+      "phrases": [
+        "Pick out the batteries from the blocks and place them into the green box",
+        "PickOutBatteries",
+        "Pick out battery 1 (without grabbing any block)",
+        "Pick out battery 2 (without grabbing any block)",
+        "Pick out battery 3 (without grabbing any block)",
+        "Pick out the batteries from the blocks and place them into the green box.",
+        "Take batteries out of blocks and put them in the green box.",
+        "Separate batteries from blocks and lay them into the green container.",
+        "Extract batteries from blocks and set them inside the green box.",
+        "Retrieve batteries from blocks and store them in the green box."
+      ],
+      "slug": "pick_out_battery",
+      "task_dir": "tasks/G1_Dex1_PickOutBatteries",
+      "task_id": "T11"
+    },
+    "G1_Dex1_PlacePhotoFrame": {
+      "difficulty": "Medium",
+      "en_name": "PlacePhotoFrame",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_PlacePhotoFrame/manifest.json",
+      "phrases": [
+        "Open the photo frame and place it on the table",
+        "PlacePhotoFrame",
+        "Grab the photo frame",
+        "Open the frame stand",
+        "Straighten the photo frame",
+        "Open the photo frame and place it on the table.",
+        "Unfold the photo frame and set it on the tabletop.",
+        "Expand the photo frame and lay it on the table.",
+        "Flip open the photo frame and put it on the table.",
+        "Unfold the frame and position it on the table surface."
+      ],
+      "slug": "place_photo_frames",
+      "task_dir": "tasks/G1_Dex1_PlacePhotoFrame",
+      "task_id": "T07"
+    },
+    "G1_Dex1_PlugCharger": {
+      "difficulty": "Hard",
+      "en_name": "PlugCharger",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_PlugCharger/manifest.json",
+      "phrases": [
+        "Position the power strip properly and plug the plug into the first socket",
+        "PlugCharger",
+        "Grab the power strip",
+        "Grab the plug",
+        "Plug it into the power strip",
+        "Position the power strip properly and plug the plug into the first socket.",
+        "Straighten the power strip and insert the plug into the first jack.",
+        "Adjust the power strip well and put the plug in the first socket.",
+        "Align the power strip correctly and plug into the first outlet.",
+        "Set the power strip straight and insert plug into first socket."
+      ],
+      "slug": "plug_charger",
+      "task_dir": "tasks/G1_Dex1_PlugCharger",
+      "task_id": "T10"
+    },
+    "G1_Dex1_PlugInEthernet": {
+      "difficulty": "Medium",
+      "en_name": "PlugInEthernet",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_PlugInEthernet/manifest.json",
+      "phrases": [
+        "Plug the Ethernet cable into the network port",
+        "PlugInEthernet",
+        "Grab the ethernet cable",
+        "Hold the network port",
+        "Plug the cable into the network port",
+        "Plug the Ethernet cable into the network port.",
+        "Insert the network cable into the port jack.",
+        "Fit the Ethernet cord into the network port.",
+        "Connect the Ethernet cable to the port.",
+        "Push the network cable into the network port."
+      ],
+      "slug": "plug_in_ethernet",
+      "task_dir": "tasks/G1_Dex1_PlugInEthernet",
+      "task_id": "T26"
+    },
+    "G1_Dex1_PourOutMedicine": {
+      "difficulty": "Hard",
+      "en_name": "PourOutMedicine",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_PourOutMedicine/manifest.json",
+      "phrases": [
+        "Unscrew the bottle cap and pour the medicine from the bottle into the container",
+        "PourOutMedicine",
+        "Open the pill bottle cap",
+        "Pour out the medicine",
+        "Unscrew the bottle cap and pour the medicine from the bottle into the container.",
+        "Twist off the cap and pour medicine from bottle into the box.",
+        "Remove the bottle lid and empty medicine into the container.",
+        "Uncap the bottle and pour its medicine into the box.",
+        "Twist open the cap and transfer medicine to the container."
+      ],
+      "slug": "open_pill_bottle",
+      "task_dir": "tasks/G1_Dex1_PourOutMedicine",
+      "task_id": "T14"
+    },
+    "G1_Dex1_RemovePinnedNote": {
+      "difficulty": "Medium",
+      "en_name": "RemovePinnedNote",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_RemovePinnedNote/manifest.json",
+      "phrases": [
+        "Remove the note that is pinned to the board with push pins",
+        "RemovePinnedNote",
+        "Pull out all the push pins and place them into the storage box",
+        "Put the note back into the storage box",
+        "Remove the note that is pinned to the board with push pins.",
+        "Take down the push-pinned note from the board.",
+        "Detach the note fixed by push pins off the board.",
+        "Pull the pinned note away from the board surface.",
+        "Unpin the note and take it off the board."
+      ],
+      "slug": "remove_pinned_note",
+      "task_dir": "tasks/G1_Dex1_RemovePinnedNote",
+      "task_id": "T30"
+    },
+    "G1_Dex1_SpellRobot": {
+      "difficulty": "Medium",
+      "en_name": "SpellRobot",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_SpellRobot/manifest.json",
+      "phrases": [
+        "Arrange the letter blocks to spell \"robot\"",
+        "SpellRobot",
+        "Grab the spelling board",
+        "Place letter b onto the board",
+        "Place letter o onto the board",
+        "Place letter t onto the board",
+        "Arrange the letter blocks to spell \"robot\".",
+        "Line letter blocks up to form the word robot.",
+        "Set letter tiles in order to spell robot.",
+        "Lay letter blocks sequentially to write robot.",
+        "Organize letter cubes to make the spelling robot."
+      ],
+      "slug": "spell_robot",
+      "task_dir": "tasks/G1_Dex1_SpellRobot",
+      "task_id": "T22"
+    },
+    "G1_Dex1_StackBowls": {
+      "difficulty": "Easy",
+      "en_name": "StackBowls",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_StackBowls/manifest.json",
+      "phrases": [
+        "Stack the three bowls in the order: red, green, blue",
+        "StackBowls",
+        "Place bowl 1 in the middle",
+        "Stack bowl 2 onto bowl 1",
+        "Stack bowl 3 onto bowl 2",
+        "Stack the three bowls in the order: red, green, blue.",
+        "Pile three bowls following red, green, blue sequence.",
+        "Layer three bowls in red then green then blue order.",
+        "Make a stack of three bowls ordered red, green, blue.",
+        "Set three bowls stacked as red, green, blue."
+      ],
+      "slug": "stack_bowls_three",
+      "task_dir": "tasks/G1_Dex1_StackBowls",
+      "task_id": "T27"
+    },
+    "G1_Dex1_StoreCups": {
+      "difficulty": "Easy",
+      "en_name": "StoreCups",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_StoreCups/manifest.json",
+      "phrases": [
+        "Place the paper cups on the table into the cup rack one by one",
+        "StoreCups",
+        "Place paper cup 1 into the rack",
+        "Place paper cup 2 into the rack",
+        "Place paper cup 3 into the rack",
+        "Place the paper cups on the table into the cup rack one by one.",
+        "Set table paper cups into the cup holder one at a time.",
+        "Lay paper cups from table into rack sequentially.",
+        "Put each table paper cup into the cup rack in turn.",
+        "Transfer table paper cups to cup rack one after another."
+      ],
+      "slug": "stack_cups",
+      "task_dir": "tasks/G1_Dex1_StoreCups",
+      "task_id": "T25"
+    },
+    "G1_Dex1_StoreEarphones": {
+      "difficulty": "Hard",
+      "en_name": "StoreEarphones",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_StoreEarphones/manifest.json",
+      "phrases": [
+        "Place the earphones into the charging case and put the case into the storage box",
+        "StoreEarphones",
+        "Grab the earphone case",
+        "Put the left earphone into the case",
+        "Put the right earphone into the case",
+        "Close the earphone case lid and put the case into the storage box",
+        "Place the earphones into the charging case and put the case into the storage box.",
+        "Set earbuds in charging case then put case inside storage box.",
+        "Lay earphones into charge case and store case in container box.",
+        "Insert earphones into charging case and place case in storage box.",
+        "Put earbuds inside charge case then stow case in storage box."
+      ],
+      "slug": "store_earphones",
+      "task_dir": "tasks/G1_Dex1_StoreEarphones",
+      "task_id": "T28"
+    },
+    "G1_Dex1_StorePaddle": {
+      "difficulty": "Medium",
+      "en_name": "StorePaddle",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_StorePaddle/manifest.json",
+      "phrases": [
+        "Put the table tennis paddle into its case and zip it up",
+        "StorePaddle",
+        "Put the paddle into the case",
+        "Zip up the paddle case",
+        "Put the table tennis paddle into its case and zip it up.",
+        "Place ping-pong paddle inside its sleeve and close zipper.",
+        "Set table tennis racket into case and zip shut.",
+        "Lay the paddle into its cover and pull the zipper closed.",
+        "Insert table tennis paddle into case and zip the cover."
+      ],
+      "slug": "store_racket",
+      "task_dir": "tasks/G1_Dex1_StorePaddle",
+      "task_id": "T23"
+    },
+    "G1_Dex1_SyringeWaterTransfer": {
+      "difficulty": "Medium",
+      "en_name": "SyringeWaterTransfer",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_SyringeWaterTransfer/manifest.json",
+      "phrases": [
+        "Transfer water from the large cup to the small cup using a syringe",
+        "SyringeWaterTransfer",
+        "Draw water from the large cup using the syringe",
+        "Inject the water into the small cup",
+        "Transfer water from the large cup to the small cup using a syringe.",
+        "Use a syringe to move water from the big cup into the small cup.",
+        "Draw water from the large cup with the syringe and inject it into the small cup.",
+        "Use the syringe to transfer the water from the bigger cup to the smaller cup.",
+        "Move the water from the large cup to the small cup by using a syringe."
+      ],
+      "slug": "syring_water",
+      "task_dir": "tasks/G1_Dex1_SyringeWaterTransfer",
+      "task_id": "T32"
+    },
+    "G1_Dex1_ToolboxStorage": {
+      "difficulty": "Hard",
+      "en_name": "ToolboxStorage",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_ToolboxStorage/manifest.json",
+      "phrases": [
+        "Store all the tools on the table in the toolbox and lock the toolbox",
+        "ToolboxStorage",
+        "Store two tools in the toolbox.",
+        "Store all the remaining tools in the toolbox.",
+        "Close the toolbox lid.",
+        "Lock the toolbox.",
+        "Store all the tools on the table in the toolbox and lock the toolbox.",
+        "Put all tools from the table into the toolbox and lock it.",
+        "Gather every tool on the table into the toolbox then close and lock the box.",
+        "Collect all table tools and store them inside the locked toolbox.",
+        "Place all tools lying on the table into the toolbox and secure the lock."
+      ],
+      "slug": "toolbox_storage",
+      "task_dir": "tasks/G1_Dex1_ToolboxStorage",
+      "task_id": "T09"
+    },
+    "G1_Dex1_Unlock": {
+      "difficulty": "Hard",
+      "en_name": "Unlock",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_Unlock/manifest.json",
+      "phrases": [
+        "Unlock the lock using the key",
+        "Unlock",
+        "Pick up the lock",
+        "Turn the key",
+        "Flip the metal ring",
+        "Unlock the lock using the key.",
+        "Use the key to open the lock.",
+        "Open the lock with a key.",
+        "Unfasten the lock by means of the key.",
+        "Release the lock using the matching key."
+      ],
+      "slug": "unlock",
+      "task_dir": "tasks/G1_Dex1_Unlock",
+      "task_id": "T12"
+    },
+    "G1_Dex1_ZipUp": {
+      "difficulty": "Medium",
+      "en_name": "ZipUp",
+      "has_engrams": true,
+      "manifest": "tasks/G1_Dex1_ZipUp/manifest.json",
+      "phrases": [
+        "Straighten the storage pouch and zip it up",
+        "ZipUp",
+        "Straighten the pouch",
+        "Zip up the pouch",
+        "Straighten the storage pouch and zip it up.",
+        "Align the storage bag and close its zipper.",
+        "Smooth out the pouch and zip it shut.",
+        "Adjust the storage pouch straight and pull the zipper closed.",
+        "Flatten the storage bag and zip it fully."
+      ],
+      "slug": "zip_up",
+      "task_dir": "tasks/G1_Dex1_ZipUp",
+      "task_id": "T19"
+    }
+  }
+}

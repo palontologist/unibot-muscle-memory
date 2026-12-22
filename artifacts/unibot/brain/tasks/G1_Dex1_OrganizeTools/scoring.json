@@ -1,0 +1,48 @@
+{
+  "task": "G1_Dex1_OrganizeTools",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "grab_tool_1_and_return_it_to_the_rack",
+      "name": "Grab tool 1 and return it to the rack",
+      "points": 25,
+      "order": 1,
+      "description": "Grab tool 1 and return it to the rack",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "grab_tool_2_and_return_it_to_the_rack",
+      "name": "Grab tool 2 and return it to the rack",
+      "points": 25,
+      "order": 2,
+      "description": "Grab tool 2 and return it to the rack",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "grab_tool_3_and_return_it_to_the_rack",
+      "name": "Grab tool 3 and return it to the rack",
+      "points": 25,
+      "order": 3,
+      "description": "Grab tool 3 and return it to the rack",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "grab_tool_4_and_return_it_to_the_rack",
+      "name": "Grab tool 4 and return it to the rack",
+      "points": 25,
+      "order": 4,
+      "description": "Grab tool 4 and return it to the rack",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

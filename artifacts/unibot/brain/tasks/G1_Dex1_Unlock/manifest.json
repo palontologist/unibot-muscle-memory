@@ -1,0 +1,91 @@
+{
+  "task": "G1_Dex1_Unlock",
+  "phrases": [
+    "Unlock the lock using the key.",
+    "Use the key to open the lock.",
+    "Open the lock with a key.",
+    "Unfasten the lock by means of the key.",
+    "Release the lock using the matching key.",
+    "Unlock the lock using the key",
+    "Unlock",
+    "Pick up the lock",
+    "Turn the key",
+    "Flip the metal ring"
+  ],
+  "total_frames": 420522,
+  "total_episodes": 970,
+  "grasp_cycles": 1255,
+  "cycles_per_episode": 1.29,
+  "dominant_hand": "right",
+  "hand_tally": {
+    "both": 9,
+    "left": 414,
+    "right": 546,
+    "none": 1
+  },
+  "segment_methods": {
+    "contact": 969,
+    "percentile": 1,
+    "thirds": 0
+  },
+  "calibration": {
+    "close_cmd_max": 0.5,
+    "gap_on": 0.15,
+    "left_held_width": 0.4907,
+    "left_held_width_iqr": 0.0533,
+    "left_width_repeatable": true,
+    "right_held_width": 0.4868,
+    "right_held_width_iqr": 0.0891,
+    "right_width_repeatable": true
+  },
+  "phases": [
+    {
+      "id": 0,
+      "name": "phase0_approach",
+      "sign_in": "PRE_CONTACT",
+      "sign_out": "CONTACT_VERIFIED",
+      "engram_file": "phase0_approach.pt",
+      "uses_vision": true,
+      "frames": 245203,
+      "description": "Aim and reach toward the target until gripper contact is verified. Uses the camera to localize the object.",
+      "metrics": {
+        "samples": 60744,
+        "val_huber": 0.04003,
+        "val_mae_rad": 0.11576,
+        "size_kb": 337.6
+      }
+    },
+    {
+      "id": 1,
+      "name": "phase1_grasp_and_lift",
+      "sign_in": "CONTACT_VERIFIED",
+      "sign_out": "PLACE_AND_RELEASE",
+      "engram_file": "phase1_grasp_and_lift.pt",
+      "uses_vision": false,
+      "frames": 134907,
+      "description": "Hold the verified object width, lift, and transport; opens the jaws at the end of the transport (the release command that triggers Phase 2).",
+      "metrics": {
+        "samples": 34070,
+        "val_huber": 0.09409,
+        "val_mae_rad": 0.20298,
+        "size_kb": 232.2
+      }
+    },
+    {
+      "id": 2,
+      "name": "phase2_place_and_release",
+      "sign_in": "PLACE_AND_RELEASE",
+      "sign_out": "DONE",
+      "engram_file": "phase2_place_and_release.pt",
+      "uses_vision": false,
+      "frames": 40412,
+      "description": "Release, retract, and complete; the router re-arms Phase 0 after a dwell timeout for the next sub-pick.",
+      "metrics": {
+        "samples": 9012,
+        "val_huber": 0.41394,
+        "val_mae_rad": 0.46429,
+        "size_kb": 232.3
+      }
+    }
+  ]
+}

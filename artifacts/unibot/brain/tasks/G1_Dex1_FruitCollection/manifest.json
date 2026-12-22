@@ -1,0 +1,89 @@
+{
+  "task": "G1_Dex1_FruitCollection",
+  "phrases": [
+    "Put all the fruits into the fruit basket.",
+    "Place all fruits inside the fruit basket.",
+    "Collect all fruits and put them into the fruit basket.",
+    "Put every fruit into the fruit basket.",
+    "Gather all fruits into the fruit basket.",
+    "Put all the fruits into the fruit basket",
+    "FruitCollection",
+    "Grab fruit 1 and put it into the basket",
+    "Grab fruit 2 and put it into the basket"
+  ],
+  "total_frames": 340701,
+  "total_episodes": 1050,
+  "grasp_cycles": 1284,
+  "cycles_per_episode": 1.22,
+  "dominant_hand": "right",
+  "hand_tally": {
+    "right": 981,
+    "left": 47,
+    "none": 22
+  },
+  "segment_methods": {
+    "contact": 1028,
+    "percentile": 22,
+    "thirds": 0
+  },
+  "calibration": {
+    "close_cmd_max": 0.5,
+    "gap_on": 0.15,
+    "left_held_width": 0.7776,
+    "left_held_width_iqr": 0.3292,
+    "left_width_repeatable": false,
+    "right_held_width": 0.5278,
+    "right_held_width_iqr": 0.1118,
+    "right_width_repeatable": true
+  },
+  "phases": [
+    {
+      "id": 0,
+      "name": "phase0_approach",
+      "sign_in": "PRE_CONTACT",
+      "sign_out": "CONTACT_VERIFIED",
+      "engram_file": "phase0_approach.pt",
+      "uses_vision": true,
+      "frames": 268413,
+      "description": "Aim and reach toward the target until gripper contact is verified. Uses the camera to localize the object.",
+      "metrics": {
+        "samples": 66645,
+        "val_huber": 0.0627,
+        "val_mae_rad": 0.09398,
+        "size_kb": 337.6
+      }
+    },
+    {
+      "id": 1,
+      "name": "phase1_grasp_and_lift",
+      "sign_in": "CONTACT_VERIFIED",
+      "sign_out": "PLACE_AND_RELEASE",
+      "engram_file": "phase1_grasp_and_lift.pt",
+      "uses_vision": false,
+      "frames": 27661,
+      "description": "Hold the verified object width, lift, and transport; opens the jaws at the end of the transport (the release command that triggers Phase 2).",
+      "metrics": {
+        "samples": 7314,
+        "val_huber": 0.30729,
+        "val_mae_rad": 0.30151,
+        "size_kb": 232.2
+      }
+    },
+    {
+      "id": 2,
+      "name": "phase2_place_and_release",
+      "sign_in": "PLACE_AND_RELEASE",
+      "sign_out": "DONE",
+      "engram_file": "phase2_place_and_release.pt",
+      "uses_vision": false,
+      "frames": 44627,
+      "description": "Release, retract, and complete; the router re-arms Phase 0 after a dwell timeout for the next sub-pick.",
+      "metrics": {
+        "samples": 9796,
+        "val_huber": 0.28634,
+        "val_mae_rad": 0.21515,
+        "size_kb": 232.3
+      }
+    }
+  ]
+}

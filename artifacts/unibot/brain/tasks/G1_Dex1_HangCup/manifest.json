@@ -1,0 +1,87 @@
+{
+  "task": "G1_Dex1_HangCup",
+  "phrases": [
+    "Hang the cup on the marked spot on the cup rack.",
+    "Hang the cup on the marked position of the cup rack.",
+    "Hook the cup onto the marked spot of the cup rack.",
+    "Hang the cup at the marked place on the cup rack.",
+    "Hook the cup on the marked position on the cup rack.",
+    "Hang the cup on the marked spot on the cup rack",
+    "HangCup",
+    "Grab the cup handle",
+    "Hang it on the marked spot on the rack"
+  ],
+  "total_frames": 194564,
+  "total_episodes": 1043,
+  "grasp_cycles": 1122,
+  "cycles_per_episode": 1.08,
+  "dominant_hand": "right",
+  "hand_tally": {
+    "right": 648,
+    "none": 392,
+    "left": 3
+  },
+  "segment_methods": {
+    "contact": 651,
+    "percentile": 392,
+    "thirds": 0
+  },
+  "calibration": {
+    "close_cmd_max": 0.5,
+    "gap_on": 0.15,
+    "left_held_width": 0.2952,
+    "left_held_width_iqr": 0.0872,
+    "left_width_repeatable": true,
+    "right_held_width": 0.1473,
+    "right_held_width_iqr": 0.046,
+    "right_width_repeatable": true
+  },
+  "phases": [
+    {
+      "id": 0,
+      "name": "phase0_approach",
+      "sign_in": "PRE_CONTACT",
+      "sign_out": "CONTACT_VERIFIED",
+      "engram_file": "phase0_approach.pt",
+      "uses_vision": true,
+      "frames": 95389,
+      "description": "Aim and reach toward the target until gripper contact is verified. Uses the camera to localize the object.",
+      "metrics": {
+        "skipped": true,
+        "reason": "vision engram preserved"
+      }
+    },
+    {
+      "id": 1,
+      "name": "phase1_grasp_and_lift",
+      "sign_in": "CONTACT_VERIFIED",
+      "sign_out": "PLACE_AND_RELEASE",
+      "engram_file": "phase1_grasp_and_lift.pt",
+      "uses_vision": true,
+      "frames": 57270,
+      "description": "Hold the verified object width, lift, and transport; opens the jaws at the end of the transport (the release command that triggers Phase 2).",
+      "metrics": {
+        "samples": 14717,
+        "val_huber": 0.27997,
+        "val_mae_rad": 0.17768,
+        "size_kb": 334.2
+      }
+    },
+    {
+      "id": 2,
+      "name": "phase2_place_and_release",
+      "sign_in": "PLACE_AND_RELEASE",
+      "sign_out": "DONE",
+      "engram_file": "phase2_place_and_release.pt",
+      "uses_vision": true,
+      "frames": 41905,
+      "description": "Release, retract, and complete; the router re-arms Phase 0 after a dwell timeout for the next sub-pick.",
+      "metrics": {
+        "samples": 9393,
+        "val_huber": 0.42939,
+        "val_mae_rad": 0.26117,
+        "size_kb": 334.4
+      }
+    }
+  ]
+}

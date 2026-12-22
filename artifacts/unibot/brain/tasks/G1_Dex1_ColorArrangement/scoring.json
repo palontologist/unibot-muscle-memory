@@ -1,0 +1,40 @@
+{
+  "task": "G1_Dex1_ColorArrangement",
+  "task_id": "T06",
+  "total_points": 100,
+  "inferred": false,
+  "explicit_only": true,
+  "note": "Official scoring rubric supplied by organizers 2026-12-22 (single-task test): 3 ordered stages. Runtime status is heuristic (completed grasp->release cycles mapped in order); visual confirmation from flight frames is the ground truth.",
+  "stages": [
+    {
+      "id": "red_rightmost",
+      "name": "Place the red block in the rightmost position",
+      "points": 30,
+      "order": 1,
+      "description": "Place the red block in the rightmost position",
+      "hints": {
+        "heuristic": "phase_progress"
+      }
+    },
+    {
+      "id": "green_middle",
+      "name": "Place the green block in the middle position",
+      "points": 30,
+      "order": 2,
+      "description": "Place the green block in the middle position",
+      "hints": {
+        "heuristic": "phase_progress"
+      }
+    },
+    {
+      "id": "yellow_leftmost",
+      "name": "Place the yellow block in the leftmost position",
+      "points": 40,
+      "order": 3,
+      "description": "Place the yellow block in the leftmost position",
+      "hints": {
+        "heuristic": "phase_progress"
+      }
+    }
+  ]
+}

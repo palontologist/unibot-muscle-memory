@@ -1,0 +1,18 @@
+{
+  "task": "G1_Dex1_ConveyorSorting",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "pick_up_the_food_items_moving_on_the_conveyor_be",
+      "name": "Pick up the food items moving on the conveyor belt and sort them onto the rack on the right by category",
+      "points": 100,
+      "order": 1,
+      "description": "Pick up the food items moving on the conveyor belt and sort them onto the rack on the right by category",
+      "hints": {
+        "heuristic": "phase_progress"
+      }
+    }
+  ]
+}

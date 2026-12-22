@@ -1,0 +1,91 @@
+{
+  "task": "G1_Dex1_FruitSorting",
+  "phrases": [
+    "Place each fruit onto the plate with the matching color.",
+    "Put every fruit on the plate that matches its color.",
+    "Set each fruit on the corresponding colored plate.",
+    "Lay each fruit onto its color-matched plate.",
+    "Put fruits on plates with the same color respectively.",
+    "Place each fruit onto the plate with the matching color",
+    "FruitSorting",
+    "Grab fruit 1 and place it onto the plate with the matching color",
+    "Grab fruit 2 and place it onto the plate with the matching color",
+    "Grab fruit 3 and place it onto the plate with the matching color"
+  ],
+  "total_frames": 330023,
+  "total_episodes": 1032,
+  "grasp_cycles": 3024,
+  "cycles_per_episode": 2.93,
+  "dominant_hand": "none",
+  "hand_tally": {
+    "none": 971,
+    "kinematic": 7,
+    "left": 26,
+    "right": 28
+  },
+  "segment_methods": {
+    "contact": 51,
+    "percentile": 974,
+    "thirds": 7
+  },
+  "calibration": {
+    "close_cmd_max": 0.5,
+    "gap_on": 0.15,
+    "left_held_width": 0.5955,
+    "left_held_width_iqr": 0.2545,
+    "left_width_repeatable": false,
+    "right_held_width": 0.5793,
+    "right_held_width_iqr": 0.2418,
+    "right_width_repeatable": false
+  },
+  "phases": [
+    {
+      "id": 0,
+      "name": "phase0_approach",
+      "sign_in": "PRE_CONTACT",
+      "sign_out": "CONTACT_VERIFIED",
+      "engram_file": "phase0_approach.pt",
+      "uses_vision": true,
+      "frames": 118761,
+      "description": "Aim and reach toward the target until gripper contact is verified. Uses the camera to localize the object.",
+      "metrics": {
+        "samples": 28920,
+        "val_huber": 0.12341,
+        "val_mae_rad": 0.13087,
+        "size_kb": 337.5
+      }
+    },
+    {
+      "id": 1,
+      "name": "phase1_grasp_and_lift",
+      "sign_in": "CONTACT_VERIFIED",
+      "sign_out": "PLACE_AND_RELEASE",
+      "engram_file": "phase1_grasp_and_lift.pt",
+      "uses_vision": false,
+      "frames": 89906,
+      "description": "Hold the verified object width, lift, and transport; opens the jaws at the end of the transport (the release command that triggers Phase 2).",
+      "metrics": {
+        "samples": 22867,
+        "val_huber": 0.23465,
+        "val_mae_rad": 0.20161,
+        "size_kb": 232.2
+      }
+    },
+    {
+      "id": 2,
+      "name": "phase2_place_and_release",
+      "sign_in": "PLACE_AND_RELEASE",
+      "sign_out": "DONE",
+      "engram_file": "phase2_place_and_release.pt",
+      "uses_vision": false,
+      "frames": 121356,
+      "description": "Release, retract, and complete; the router re-arms Phase 0 after a dwell timeout for the next sub-pick.",
+      "metrics": {
+        "samples": 29312,
+        "val_huber": 0.16808,
+        "val_mae_rad": 0.13815,
+        "size_kb": 232.3
+      }
+    }
+  ]
+}

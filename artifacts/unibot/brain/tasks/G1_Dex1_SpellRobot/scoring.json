@@ -1,0 +1,18 @@
+{
+  "task": "G1_Dex1_SpellRobot",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "arrange_the_letter_blocks_to_spell_robot",
+      "name": "Arrange the letter blocks to spell \"robot\"",
+      "points": 100,
+      "order": 1,
+      "description": "Arrange the letter blocks to spell \"robot\"",
+      "hints": {
+        "heuristic": "phase_progress"
+      }
+    }
+  ]
+}

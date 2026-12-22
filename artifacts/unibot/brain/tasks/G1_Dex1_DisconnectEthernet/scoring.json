@@ -1,0 +1,68 @@
+{
+  "task": "G1_Dex1_DisconnectEthernet",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "unplug_the_ethernet_cable_from_the_network_port",
+      "name": "Unplug the Ethernet cable from the network port",
+      "points": 17,
+      "order": 1,
+      "description": "Unplug the Ethernet cable from the network port",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "pull_the_ethernet_cable_out_of_the_network_port",
+      "name": "Pull the Ethernet cable out of the network port",
+      "points": 17,
+      "order": 2,
+      "description": "Pull the Ethernet cable out of the network port",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "take_the_ethernet_cable_out_of_the_network_jack",
+      "name": "Take the Ethernet cable out of the network jack",
+      "points": 17,
+      "order": 3,
+      "description": "Take the Ethernet cable out of the network jack",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "detach_the_network_cable_from_the_port",
+      "name": "Detach the network cable from the port",
+      "points": 17,
+      "order": 4,
+      "description": "Detach the network cable from the port",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "hold_the_network_port_then_grip_the_ethernet_cab",
+      "name": "Hold the network port, then grip the Ethernet cable",
+      "points": 16,
+      "order": 5,
+      "description": "Hold the network port, then grip the Ethernet cable",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "unplug_the_ethernet_cable",
+      "name": "Unplug the Ethernet cable",
+      "points": 16,
+      "order": 6,
+      "description": "Unplug the Ethernet cable",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

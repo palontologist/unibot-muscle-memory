@@ -1,0 +1,90 @@
+{
+  "task": "G1_Dex1_StoreCups",
+  "phrases": [
+    "Place the paper cups on the table into the cup rack one by one.",
+    "Set table paper cups into the cup holder one at a time.",
+    "Lay paper cups from table into rack sequentially.",
+    "Put each table paper cup into the cup rack in turn.",
+    "Transfer table paper cups to cup rack one after another.",
+    "Place the paper cups on the table into the cup rack one by one",
+    "StoreCups",
+    "Place paper cup 1 into the rack",
+    "Place paper cup 2 into the rack",
+    "Place paper cup 3 into the rack"
+  ],
+  "total_frames": 609391,
+  "total_episodes": 1025,
+  "grasp_cycles": 1044,
+  "cycles_per_episode": 1.02,
+  "dominant_hand": "right",
+  "hand_tally": {
+    "right": 592,
+    "none": 4,
+    "left": 429
+  },
+  "segment_methods": {
+    "contact": 1021,
+    "percentile": 4,
+    "thirds": 0
+  },
+  "calibration": {
+    "close_cmd_max": 0.5,
+    "gap_on": 0.15,
+    "left_held_width": 0.2532,
+    "left_held_width_iqr": 0.0141,
+    "left_width_repeatable": true,
+    "right_held_width": 0.1919,
+    "right_held_width_iqr": 0.0468,
+    "right_width_repeatable": true
+  },
+  "phases": [
+    {
+      "id": 0,
+      "name": "phase0_approach",
+      "sign_in": "PRE_CONTACT",
+      "sign_out": "CONTACT_VERIFIED",
+      "engram_file": "phase0_approach.pt",
+      "uses_vision": true,
+      "frames": 516929,
+      "description": "Aim and reach toward the target until gripper contact is verified. Uses the camera to localize the object.",
+      "metrics": {
+        "samples": 127062,
+        "val_huber": 0.03958,
+        "val_mae_rad": 0.10077,
+        "size_kb": 337.6
+      }
+    },
+    {
+      "id": 1,
+      "name": "phase1_grasp_and_lift",
+      "sign_in": "CONTACT_VERIFIED",
+      "sign_out": "PLACE_AND_RELEASE",
+      "engram_file": "phase1_grasp_and_lift.pt",
+      "uses_vision": false,
+      "frames": 45487,
+      "description": "Hold the verified object width, lift, and transport; opens the jaws at the end of the transport (the release command that triggers Phase 2).",
+      "metrics": {
+        "samples": 11759,
+        "val_huber": 0.21537,
+        "val_mae_rad": 0.22936,
+        "size_kb": 232.2
+      }
+    },
+    {
+      "id": 2,
+      "name": "phase2_place_and_release",
+      "sign_in": "PLACE_AND_RELEASE",
+      "sign_out": "DONE",
+      "engram_file": "phase2_place_and_release.pt",
+      "uses_vision": false,
+      "frames": 46975,
+      "description": "Release, retract, and complete; the router re-arms Phase 0 after a dwell timeout for the next sub-pick.",
+      "metrics": {
+        "samples": 12506,
+        "val_huber": 0.23853,
+        "val_mae_rad": 0.24134,
+        "size_kb": 232.3
+      }
+    }
+  ]
+}

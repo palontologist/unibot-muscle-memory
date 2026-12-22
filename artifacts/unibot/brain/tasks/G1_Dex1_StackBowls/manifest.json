@@ -1,0 +1,89 @@
+{
+  "task": "G1_Dex1_StackBowls",
+  "phrases": [
+    "Stack the three bowls in the order: red, green, blue.",
+    "Pile three bowls following red, green, blue sequence.",
+    "Layer three bowls in red then green then blue order.",
+    "Make a stack of three bowls ordered red, green, blue.",
+    "Set three bowls stacked as red, green, blue.",
+    "Stack the three bowls in the order: red, green, blue",
+    "StackBowls",
+    "Place bowl 1 in the middle",
+    "Stack bowl 2 onto bowl 1",
+    "Stack bowl 3 onto bowl 2"
+  ],
+  "total_frames": 295609,
+  "total_episodes": 979,
+  "grasp_cycles": 2925,
+  "cycles_per_episode": 2.99,
+  "dominant_hand": "right",
+  "hand_tally": {
+    "left": 244,
+    "right": 735
+  },
+  "segment_methods": {
+    "contact": 979,
+    "percentile": 0,
+    "thirds": 0
+  },
+  "calibration": {
+    "close_cmd_max": 0.5,
+    "gap_on": 0.15,
+    "left_held_width": 0.2494,
+    "left_held_width_iqr": 0.1161,
+    "left_width_repeatable": true,
+    "right_held_width": 0.2544,
+    "right_held_width_iqr": 0.0845,
+    "right_width_repeatable": true
+  },
+  "phases": [
+    {
+      "id": 0,
+      "name": "phase0_approach",
+      "sign_in": "PRE_CONTACT",
+      "sign_out": "CONTACT_VERIFIED",
+      "engram_file": "phase0_approach.pt",
+      "uses_vision": true,
+      "frames": 108056,
+      "description": "Aim and reach toward the target until gripper contact is verified. Uses the camera to localize the object.",
+      "metrics": {
+        "samples": 26223,
+        "val_huber": 0.13068,
+        "val_mae_rad": 0.22001,
+        "size_kb": 337.6
+      }
+    },
+    {
+      "id": 1,
+      "name": "phase1_grasp_and_lift",
+      "sign_in": "CONTACT_VERIFIED",
+      "sign_out": "PLACE_AND_RELEASE",
+      "engram_file": "phase1_grasp_and_lift.pt",
+      "uses_vision": false,
+      "frames": 63501,
+      "description": "Hold the verified object width, lift, and transport; opens the jaws at the end of the transport (the release command that triggers Phase 2).",
+      "metrics": {
+        "samples": 16237,
+        "val_huber": 0.23836,
+        "val_mae_rad": 0.21554,
+        "size_kb": 232.2
+      }
+    },
+    {
+      "id": 2,
+      "name": "phase2_place_and_release",
+      "sign_in": "PLACE_AND_RELEASE",
+      "sign_out": "DONE",
+      "engram_file": "phase2_place_and_release.pt",
+      "uses_vision": false,
+      "frames": 124052,
+      "description": "Release, retract, and complete; the router re-arms Phase 0 after a dwell timeout for the next sub-pick.",
+      "metrics": {
+        "samples": 30067,
+        "val_huber": 0.1584,
+        "val_mae_rad": 0.22874,
+        "size_kb": 232.3
+      }
+    }
+  ]
+}

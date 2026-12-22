@@ -1,0 +1,1069 @@
+{
+ "summary": {
+  "n_nodes": 24,
+  "n_edges": 38,
+  "by_layer": {
+   "reflex": 5,
+   "muscle_memory": 3,
+   "cortex": 10,
+   "perception": 5,
+   "body_schema": 1
+  },
+  "learned": 9,
+  "planned": 4,
+  "maturity": {
+   "mature": 4,
+   "mvp": 16,
+   "planned": 4
+  }
+ },
+ "nodes": [
+  {
+   "id": "detector",
+   "name": "Object detector",
+   "layer": "perception",
+   "biology": "visual cortex (V1/V2 object selectivity)",
+   "learned": true,
+   "status": "mvp",
+   "inputs": [
+    {
+     "name": "rgb",
+     "type": "HxWx3 uint8",
+     "description": ""
+    },
+    {
+     "name": "prompts",
+     "type": "list[str]",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "detections",
+     "type": "list[Detection]",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.perception.yolo_backend/open_vocab_backend",
+   "collapse_check": true,
+   "notes": "YOLO / YOLO-World; VLM only as optional timeout-guarded fallback."
+  },
+  {
+   "id": "tracker",
+   "name": "Object tracker",
+   "layer": "perception",
+   "biology": "retinotopic persistence / visual working memory",
+   "learned": false,
+   "status": "mvp",
+   "inputs": [
+    {
+     "name": "detections",
+     "type": "list[Detection]",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "tracks",
+     "type": "list[Track]",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.perception.tracker",
+   "collapse_check": false,
+   "notes": "IoU/centroid greedy matching gives stable track ids across frames."
+  },
+  {
+   "id": "attributes",
+   "name": "Attribute extractor",
+   "layer": "perception",
+   "biology": "colour/feature selective channels",
+   "learned": false,
+   "status": "mvp",
+   "inputs": [
+    {
+     "name": "rgb",
+     "type": "HxWx3 uint8",
+     "description": ""
+    },
+    {
+     "name": "bbox",
+     "type": "xyxy",
+     "description": ""
+    },
+    {
+     "name": "prev_uv",
+     "type": "uv?",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "attrs",
+     "type": "dict[hsv,color,brown_score,area,motion]",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.perception.attributes",
+   "collapse_check": false,
+   "notes": "Cheap deterministic signals; the brain composes meaning over time."
+  },
+  {
+   "id": "scene_memory",
+   "name": "Temporal object memory",
+   "layer": "perception",
+   "biology": "hippocampal working memory",
+   "learned": false,
+   "status": "mvp",
+   "inputs": [
+    {
+     "name": "records",
+     "type": "list[dict]",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "history",
+     "type": "ObjectMemory",
+     "description": ""
+    },
+    {
+     "name": "trends",
+     "type": "dict",
+     "description": ""
+    },
+    {
+     "name": "summary",
+     "type": "list[dict]",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.perception.memory",
+   "collapse_check": false,
+   "notes": "Rolling history per track: trend/stable/above_for for condition monitors."
+  },
+  {
+   "id": "scene_graph",
+   "name": "Scene graph builder",
+   "layer": "perception",
+   "biology": "association cortex scene representation",
+   "learned": false,
+   "status": "mvp",
+   "inputs": [
+    {
+     "name": "tracks",
+     "type": "list[Track]",
+     "description": ""
+    },
+    {
+     "name": "attrs",
+     "type": "dict",
+     "description": ""
+    },
+    {
+     "name": "instruction",
+     "type": "str",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "objects",
+     "type": "list[SceneObject]",
+     "description": ""
+    },
+    {
+     "name": "relations",
+     "type": "list[SceneRelation]",
+     "description": ""
+    },
+    {
+     "name": "targets",
+     "type": "dict",
+     "description": ""
+    },
+    {
+     "name": "events",
+     "type": "list[dict]",
+     "description": ""
+    },
+    {
+     "name": "temporal",
+     "type": "dict",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.perception.service",
+   "collapse_check": false,
+   "notes": "Emits appeared/disappeared/color_changed/browning events."
+  },
+  {
+   "id": "capabilities",
+   "name": "Capability/body schema",
+   "layer": "body_schema",
+   "biology": "proprioception + body map",
+   "learned": false,
+   "status": "mvp",
+   "inputs": [
+    {
+     "name": "config",
+     "type": "json",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "tools",
+     "type": "dict",
+     "description": ""
+    },
+    {
+     "name": "primitives",
+     "type": "dict",
+     "description": ""
+    },
+    {
+     "name": "limits",
+     "type": "dict",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.capabilities",
+   "collapse_check": false,
+   "notes": "Tools, joint limits, movement primitives/emotes, safety classes."
+  },
+  {
+   "id": "task_router",
+   "name": "Task router",
+   "layer": "cortex",
+   "biology": "prefrontal task set selection",
+   "learned": true,
+   "status": "mature",
+   "inputs": [
+    {
+     "name": "instruction",
+     "type": "str",
+     "description": ""
+    },
+    {
+     "name": "calibration",
+     "type": "dict",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "task",
+     "type": "str",
+     "description": ""
+    },
+    {
+     "name": "bundle",
+     "type": "EngramBundle",
+     "description": ""
+    },
+    {
+     "name": "setup",
+     "type": "dict",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.router",
+   "collapse_check": true,
+   "notes": "Resolves instruction to one of 32 task engram folders."
+  },
+  {
+   "id": "planner",
+   "name": "Instruction planner",
+   "layer": "cortex",
+   "biology": "language / Broca-Wernicke",
+   "learned": false,
+   "status": "mvp",
+   "inputs": [
+    {
+     "name": "instruction",
+     "type": "str",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "subgoals",
+     "type": "list[Subgoal]",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.planner",
+   "collapse_check": false,
+   "notes": "Rule-based; optional VLM fallback (disabled by default)."
+  },
+  {
+   "id": "mission",
+   "name": "Mission compiler",
+   "layer": "cortex",
+   "biology": "executive control / task program",
+   "learned": false,
+   "status": "mvp",
+   "inputs": [
+    {
+     "name": "subgoals",
+     "type": "list[Subgoal]",
+     "description": ""
+    },
+    {
+     "name": "task",
+     "type": "str?",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "mission",
+     "type": "MissionProgram",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.mission",
+   "collapse_check": false,
+   "notes": "Typed steps with preconditions, success predicates, conditions, timeouts."
+  },
+  {
+   "id": "affordances",
+   "name": "Affordance engine",
+   "layer": "cortex",
+   "biology": "parietal action semantics",
+   "learned": false,
+   "status": "mvp",
+   "inputs": [
+    {
+     "name": "scene",
+     "type": "SceneGraph",
+     "description": ""
+    },
+    {
+     "name": "capabilities",
+     "type": "dict",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "actions",
+     "type": "list[Affordance]",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.affordances",
+   "collapse_check": false,
+   "notes": "Maps object class to feasible/safe primitive set."
+  },
+  {
+   "id": "condition_monitor",
+   "name": "Condition monitor",
+   "layer": "cortex",
+   "biology": "predictive coding / outcome monitoring",
+   "learned": false,
+   "status": "mvp",
+   "inputs": [
+    {
+     "name": "condition",
+     "type": "dict",
+     "description": ""
+    },
+    {
+     "name": "memory",
+     "type": "ObjectMemory",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "status",
+     "type": "ConditionStatus",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.conditions",
+   "collapse_check": false,
+   "notes": "until_color/until_visible/until_near over temporal memory, not one frame."
+  },
+  {
+   "id": "verifier",
+   "name": "Goal verifier",
+   "layer": "cortex",
+   "biology": "anterior cingulate / outcome evaluation",
+   "learned": false,
+   "status": "mvp",
+   "inputs": [
+    {
+     "name": "goal",
+     "type": "dict",
+     "description": ""
+    },
+    {
+     "name": "scene",
+     "type": "SceneGraph",
+     "description": ""
+    },
+    {
+     "name": "memory",
+     "type": "ObjectMemory?",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "result",
+     "type": "VerificationResult",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.verifier",
+   "collapse_check": false,
+   "notes": "Condition-first, heuristic otherwise; fail-open to unknown."
+  },
+  {
+   "id": "skill_binder",
+   "name": "Skill binder",
+   "layer": "cortex",
+   "biology": "premotor binding",
+   "learned": false,
+   "status": "mvp",
+   "inputs": [
+    {
+     "name": "subgoal",
+     "type": "dict",
+     "description": ""
+    },
+    {
+     "name": "scene",
+     "type": "SceneGraph",
+     "description": ""
+    },
+    {
+     "name": "memory",
+     "type": "ObjectMemory?",
+     "description": ""
+    },
+    {
+     "name": "verify",
+     "type": "dict?",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "bound_skill",
+     "type": "BoundSkill",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.skill_binding",
+   "collapse_check": false,
+   "notes": "stir(tool=spatula_track, target=meat_track, condition=until_brown)."
+  },
+  {
+   "id": "skill_executor",
+   "name": "Skill executor",
+   "layer": "cortex",
+   "biology": "action selection / gating",
+   "learned": false,
+   "status": "mvp",
+   "inputs": [
+    {
+     "name": "bound_skill",
+     "type": "BoundSkill",
+     "description": ""
+    },
+    {
+     "name": "verify",
+     "type": "dict?",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "execution",
+     "type": "SkillExecutionState",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.skill_executor",
+   "collapse_check": false,
+   "notes": "Condition-driven active control: active/completed/blocked; holds arms on completion."
+  },
+  {
+   "id": "knowledge_bank",
+   "name": "Knowledge bank",
+   "layer": "cortex",
+   "biology": "hippocampus -> cortex consolidation",
+   "learned": false,
+   "status": "mvp",
+   "inputs": [
+    {
+     "name": "outcome",
+     "type": "success/fail + anchor",
+     "description": ""
+    },
+    {
+     "name": "signature",
+     "type": "labels/verbs/conditions",
+     "description": ""
+    },
+    {
+     "name": "signals",
+     "type": "novelty/competence/entropy",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "retrieval",
+     "type": "list[KnowledgeEntry]",
+     "description": ""
+    },
+    {
+     "name": "growth",
+     "type": "bool",
+     "description": ""
+    },
+    {
+     "name": "summary",
+     "type": "dict[kind,state,bytes]",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.knowledge_bank",
+   "collapse_check": false,
+   "notes": "Grows on novelty, consolidates on verified success + replay anchors, protects consolidated skills, prunes/merges low-utility ones (JSON-backed)."
+  },
+  {
+   "id": "vlm_fallback",
+   "name": "VLM fallback",
+   "layer": "cortex",
+   "biology": "deliberate reasoning (slow)",
+   "learned": true,
+   "status": "planned",
+   "inputs": [
+    {
+     "name": "instruction",
+     "type": "str",
+     "description": ""
+    },
+    {
+     "name": "scene",
+     "type": "dict",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "subgoals",
+     "type": "list?",
+     "description": ""
+    },
+    {
+     "name": "verdict",
+     "type": "dict?",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.vlm_fallback",
+   "collapse_check": true,
+   "notes": "Optional, disabled by default, strict timeout; never in the fast loop."
+  },
+  {
+   "id": "phase_engrams",
+   "name": "Phase engrams",
+   "layer": "muscle_memory",
+   "biology": "cerebellum / motor cortex",
+   "learned": true,
+   "status": "mature",
+   "inputs": [
+    {
+     "name": "proprio",
+     "type": "tensor",
+     "description": ""
+    },
+    {
+     "name": "language",
+     "type": "tokens",
+     "description": ""
+    },
+    {
+     "name": "vision",
+     "type": "tokens?",
+     "description": ""
+    },
+    {
+     "name": "phase",
+     "type": "int",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "action_chunk",
+     "type": "Tx16",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.train_engrams",
+   "collapse_check": true,
+   "notes": "Per-task phase0_approach / phase1_grasp_and_lift / phase2_place_and_release (~334 KB each)."
+  },
+  {
+   "id": "aim_adapter",
+   "name": "Residual aim adapter",
+   "layer": "muscle_memory",
+   "biology": "visuomotor adaptation",
+   "learned": true,
+   "status": "mvp",
+   "inputs": [
+    {
+     "name": "box_features",
+     "type": "5",
+     "description": ""
+    },
+    {
+     "name": "crop_embedding",
+     "type": "32",
+     "description": ""
+    },
+    {
+     "name": "state_now",
+     "type": "16",
+     "description": ""
+    },
+    {
+     "name": "base_chunk",
+     "type": "8x16",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "delta_chunk",
+     "type": "8x16",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.aim_adapter",
+   "collapse_check": true,
+   "notes": "Bounded residual correction of phase-0 aim; fail-open to zero delta."
+  },
+  {
+   "id": "grasp_map",
+   "name": "Grasp-aim map",
+   "layer": "muscle_memory",
+   "biology": "visuomotor grasp memory",
+   "learned": true,
+   "status": "mvp",
+   "inputs": [
+    {
+     "name": "box",
+     "type": "uvwh",
+     "description": ""
+    },
+    {
+     "name": "state_now",
+     "type": "16",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "grasp_joints",
+     "type": "16",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.grasp_map",
+   "collapse_check": true,
+   "notes": "Ridge map box -> grasp posture; compared against constant-aim baseline."
+  },
+  {
+   "id": "contact_classifier",
+   "name": "Gripper contact classifier",
+   "layer": "reflex",
+   "biology": "mechanoreceptor afferents",
+   "learned": false,
+   "status": "mature",
+   "inputs": [
+    {
+     "name": "width",
+     "type": "float",
+     "description": ""
+    },
+    {
+     "name": "calibration",
+     "type": "dict",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "state",
+     "type": "GripperContact",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.contact",
+   "collapse_check": false,
+   "notes": "handle/body/empty classification from stalled width."
+  },
+  {
+   "id": "gripper_supervisor",
+   "name": "Gripper supervisor",
+   "layer": "reflex",
+   "biology": "spinal grasp reflex",
+   "learned": false,
+   "status": "mature",
+   "inputs": [
+    {
+     "name": "cmd_l",
+     "type": "float",
+     "description": ""
+    },
+    {
+     "name": "meas_l",
+     "type": "float",
+     "description": ""
+    },
+    {
+     "name": "cmd_r",
+     "type": "float",
+     "description": ""
+    },
+    {
+     "name": "meas_r",
+     "type": "float",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "cmd_l",
+     "type": "float",
+     "description": ""
+    },
+    {
+     "name": "cmd_r",
+     "type": "float",
+     "description": ""
+    },
+    {
+     "name": "sign",
+     "type": "str",
+     "description": ""
+    },
+    {
+     "name": "intervening",
+     "type": "bool",
+     "description": ""
+    }
+   ],
+   "module": "unibot.brain.skills",
+   "collapse_check": false,
+   "notes": "Approach/close/verify/retry; keeps Phase 0 when the grasp is not real."
+  },
+  {
+   "id": "hand_reflex",
+   "name": "Hand sub-brain",
+   "layer": "reflex",
+   "biology": "spinal hand circuits + cerebellum",
+   "learned": true,
+   "status": "planned",
+   "inputs": [
+    {
+     "name": "target_pose",
+     "type": "6d",
+     "description": ""
+    },
+    {
+     "name": "tactile",
+     "type": "array",
+     "description": ""
+    },
+    {
+     "name": "width",
+     "type": "float",
+     "description": ""
+    },
+    {
+     "name": "crop",
+     "type": "HxWx3",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "finger_cmds",
+     "type": "array",
+     "description": ""
+    },
+    {
+     "name": "slip",
+     "type": "float",
+     "description": ""
+    }
+   ],
+   "module": "(future) unibot.brain.hand_reflex",
+   "collapse_check": true,
+   "notes": "Next: owns last joints; gripper supervisor is ~80% of it."
+  },
+  {
+   "id": "balance_stabilizer",
+   "name": "Balance stabilizer",
+   "layer": "reflex",
+   "biology": "vestibulospinal / cerebellar",
+   "learned": true,
+   "status": "planned",
+   "inputs": [
+    {
+     "name": "imu",
+     "type": "array",
+     "description": ""
+    },
+    {
+     "name": "cmd",
+     "type": "joint_targets",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "correction",
+     "type": "joint_delta",
+     "description": ""
+    }
+   ],
+   "module": "(future) unibot.brain.balance",
+   "collapse_check": true,
+   "notes": "Only needed once the base is not fixed/tabletop."
+  },
+  {
+   "id": "active_gaze",
+   "name": "Active gaze",
+   "layer": "reflex",
+   "biology": "superior colliculus / gaze control",
+   "learned": true,
+   "status": "planned",
+   "inputs": [
+    {
+     "name": "scene",
+     "type": "SceneGraph",
+     "description": ""
+    },
+    {
+     "name": "task",
+     "type": "str",
+     "description": ""
+    }
+   ],
+   "outputs": [
+    {
+     "name": "head_target",
+     "type": "pan/tilt",
+     "description": ""
+    }
+   ],
+   "module": "(future) unibot.brain.gaze",
+   "collapse_check": true,
+   "notes": "Feeds the detector; matches active-perception work (e.g. Active Spatial Brain)."
+  }
+ ],
+ "edges": [
+  {
+   "src": "detector.detections",
+   "dst": "tracker.detections",
+   "signal": "detections"
+  },
+  {
+   "src": "tracker.tracks",
+   "dst": "attributes.bbox",
+   "signal": "track boxes"
+  },
+  {
+   "src": "attributes.attrs",
+   "dst": "scene_memory.records",
+   "signal": "attributes"
+  },
+  {
+   "src": "tracker.tracks",
+   "dst": "scene_graph.tracks",
+   "signal": "tracks"
+  },
+  {
+   "src": "attributes.attrs",
+   "dst": "scene_graph.attrs",
+   "signal": "attributes"
+  },
+  {
+   "src": "scene_memory.history",
+   "dst": "condition_monitor.memory",
+   "signal": "history"
+  },
+  {
+   "src": "scene_memory.history",
+   "dst": "verifier.memory",
+   "signal": "history"
+  },
+  {
+   "src": "scene_graph.targets",
+   "dst": "skill_binder.scene",
+   "signal": "target ids"
+  },
+  {
+   "src": "scene_memory.summary",
+   "dst": "skill_binder.memory",
+   "signal": "track summary"
+  },
+  {
+   "src": "condition_monitor.status",
+   "dst": "verifier.condition",
+   "signal": "condition status"
+  },
+  {
+   "src": "verifier.result",
+   "dst": "skill_binder.verify",
+   "signal": "verification"
+  },
+  {
+   "src": "planner.subgoals",
+   "dst": "mission.subgoals",
+   "signal": "subgoals"
+  },
+  {
+   "src": "mission.mission",
+   "dst": "skill_binder.subgoal",
+   "signal": "current step"
+  },
+  {
+   "src": "skill_binder.bound_skill",
+   "dst": "skill_executor.bound_skill",
+   "signal": "bound intent"
+  },
+  {
+   "src": "verifier.result",
+   "dst": "skill_executor.verify",
+   "signal": "verification"
+  },
+  {
+   "src": "capabilities.primitives",
+   "dst": "skill_binder.params",
+   "signal": "tool/limits"
+  },
+  {
+   "src": "capabilities.primitives",
+   "dst": "affordances.capabilities",
+   "signal": "tool/limits"
+  },
+  {
+   "src": "affordances.actions",
+   "dst": "skill_binder.params",
+   "signal": "ranked actions"
+  },
+  {
+   "src": "task_router.task",
+   "dst": "phase_engrams.phase",
+   "signal": "phase context"
+  },
+  {
+   "src": "skill_executor.execution",
+   "dst": "phase_engrams.phase",
+   "signal": "control intent"
+  },
+  {
+   "src": "phase_engrams.action_chunk",
+   "dst": "gripper_supervisor.cmd",
+   "signal": "gripper cmds"
+  },
+  {
+   "src": "contact_classifier.state",
+   "dst": "gripper_supervisor.calibration",
+   "signal": "contact state"
+  },
+  {
+   "src": "gripper_supervisor.sign",
+   "dst": "phase_engrams.phase",
+   "signal": "phase sign"
+  },
+  {
+   "src": "gripper_supervisor.intervening",
+   "dst": "skill_executor.verify",
+   "signal": "hold flag"
+  },
+  {
+   "src": "aim_adapter.delta_chunk",
+   "dst": "phase_engrams.vision",
+   "signal": "aim residual"
+  },
+  {
+   "src": "grasp_map.grasp_joints",
+   "dst": "phase_engrams.vision",
+   "signal": "grasp aim"
+  },
+  {
+   "src": "verifier.result",
+   "dst": "knowledge_bank.outcome",
+   "signal": "verified outcome"
+  },
+  {
+   "src": "skill_executor.execution",
+   "dst": "knowledge_bank.outcome",
+   "signal": "execution outcome"
+  },
+  {
+   "src": "scene_graph.targets",
+   "dst": "knowledge_bank.signature",
+   "signal": "object signature"
+  },
+  {
+   "src": "planner.subgoals",
+   "dst": "knowledge_bank.signature",
+   "signal": "verb/condition signature"
+  },
+  {
+   "src": "knowledge_bank.retrieval",
+   "dst": "skill_binder.params",
+   "signal": "reuse prior skill"
+  },
+  {
+   "src": "knowledge_bank.retrieval",
+   "dst": "planner.subgoals",
+   "signal": "reuse prior program"
+  },
+  {
+   "src": "knowledge_bank.growth",
+   "dst": "skill_binder.params",
+   "signal": "allocate or absorb"
+  },
+  {
+   "src": "vlm_fallback.subgoals",
+   "dst": "planner.subgoals",
+   "signal": "slow plan (optional)"
+  },
+  {
+   "src": "vlm_fallback.verdict",
+   "dst": "verifier.result",
+   "signal": "slow verdict (optional)"
+  },
+  {
+   "src": "hand_reflex.finger_cmds",
+   "dst": "gripper_supervisor.cmd",
+   "signal": "finger cmds (planned)"
+  },
+  {
+   "src": "active_gaze.head_target",
+   "dst": "detector.rgb",
+   "signal": "viewpoint (planned)"
+  },
+  {
+   "src": "balance_stabilizer.correction",
+   "dst": "phase_engrams.action_chunk",
+   "signal": "balance (planned)"
+  }
+ ]
+}

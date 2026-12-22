@@ -1,0 +1,91 @@
+{
+  "task": "G1_Dex1_PlacePhotoFrame",
+  "phrases": [
+    "Open the photo frame and place it on the table.",
+    "Unfold the photo frame and set it on the tabletop.",
+    "Expand the photo frame and lay it on the table.",
+    "Flip open the photo frame and put it on the table.",
+    "Unfold the frame and position it on the table surface.",
+    "Open the photo frame and place it on the table",
+    "PlacePhotoFrame",
+    "Grab the photo frame",
+    "Open the frame stand",
+    "Straighten the photo frame"
+  ],
+  "total_frames": 348459,
+  "total_episodes": 1041,
+  "grasp_cycles": 1201,
+  "cycles_per_episode": 1.15,
+  "dominant_hand": "none",
+  "hand_tally": {
+    "none": 979,
+    "left": 53,
+    "right": 8,
+    "both": 1
+  },
+  "segment_methods": {
+    "contact": 61,
+    "percentile": 980,
+    "thirds": 0
+  },
+  "calibration": {
+    "close_cmd_max": 0.5,
+    "gap_on": 0.15,
+    "left_held_width": 0.3457,
+    "left_held_width_iqr": 0.1665,
+    "left_width_repeatable": false,
+    "right_held_width": 0.2952,
+    "right_held_width_iqr": 0.1718,
+    "right_width_repeatable": false
+  },
+  "phases": [
+    {
+      "id": 0,
+      "name": "phase0_approach",
+      "sign_in": "PRE_CONTACT",
+      "sign_out": "CONTACT_VERIFIED",
+      "engram_file": "phase0_approach.pt",
+      "uses_vision": true,
+      "frames": 168772,
+      "description": "Aim and reach toward the target until gripper contact is verified. Uses the camera to localize the object.",
+      "metrics": {
+        "samples": 40117,
+        "val_huber": 0.09075,
+        "val_mae_rad": 0.16391,
+        "size_kb": 337.6
+      }
+    },
+    {
+      "id": 1,
+      "name": "phase1_grasp_and_lift",
+      "sign_in": "CONTACT_VERIFIED",
+      "sign_out": "PLACE_AND_RELEASE",
+      "engram_file": "phase1_grasp_and_lift.pt",
+      "uses_vision": false,
+      "frames": 131767,
+      "description": "Hold the verified object width, lift, and transport; opens the jaws at the end of the transport (the release command that triggers Phase 2).",
+      "metrics": {
+        "samples": 33201,
+        "val_huber": 0.10156,
+        "val_mae_rad": 0.17523,
+        "size_kb": 232.2
+      }
+    },
+    {
+      "id": 2,
+      "name": "phase2_place_and_release",
+      "sign_in": "PLACE_AND_RELEASE",
+      "sign_out": "DONE",
+      "engram_file": "phase2_place_and_release.pt",
+      "uses_vision": false,
+      "frames": 47920,
+      "description": "Release, retract, and complete; the router re-arms Phase 0 after a dwell timeout for the next sub-pick.",
+      "metrics": {
+        "samples": 12707,
+        "val_huber": 0.21279,
+        "val_mae_rad": 0.24939,
+        "size_kb": 232.3
+      }
+    }
+  ]
+}

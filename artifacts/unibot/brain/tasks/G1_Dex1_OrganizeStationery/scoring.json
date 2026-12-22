@@ -1,0 +1,38 @@
+{
+  "task": "G1_Dex1_OrganizeStationery",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "put_stationery_1_into_the_case",
+      "name": "Put stationery 1 into the case",
+      "points": 34,
+      "order": 1,
+      "description": "Put stationery 1 into the case",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "put_stationery_2_into_the_case",
+      "name": "Put stationery 2 into the case",
+      "points": 33,
+      "order": 2,
+      "description": "Put stationery 2 into the case",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "put_stationery_3_into_the_case",
+      "name": "Put stationery 3 into the case",
+      "points": 33,
+      "order": 3,
+      "description": "Put stationery 3 into the case",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

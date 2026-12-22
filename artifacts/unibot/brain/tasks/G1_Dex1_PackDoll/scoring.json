@@ -1,0 +1,58 @@
+{
+  "task": "G1_Dex1_PackDoll",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "pack_all_the_dolls_into_the_bag_then_place_the_b",
+      "name": "Pack all the dolls into the bag, then place the bag upright in front of you",
+      "points": 20,
+      "order": 1,
+      "description": "Pack all the dolls into the bag, then place the bag upright in front of you",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "put_all_dolls_into_the_bag_and_set_the_bag_strai",
+      "name": "Put all dolls into the bag and set the bag straight in front of you",
+      "points": 20,
+      "order": 2,
+      "description": "Put all dolls into the bag and set the bag straight in front of you",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "place_every_doll_inside_the_bag_and_stand_the_ba",
+      "name": "Place every doll inside the bag and stand the bag up in front",
+      "points": 20,
+      "order": 3,
+      "description": "Place every doll inside the bag and stand the bag up in front",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "pack_all_the_dolls_into_the_bag",
+      "name": "Pack all the dolls into the bag",
+      "points": 20,
+      "order": 4,
+      "description": "Pack all the dolls into the bag",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "place_the_bag_upright_in_front_of_you",
+      "name": "Place the bag upright in front of you",
+      "points": 20,
+      "order": 5,
+      "description": "Place the bag upright in front of you",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

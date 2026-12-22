@@ -1,0 +1,18 @@
+{
+  "task": "G1_Dex1_FoldTowel",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "fold_the_towel_neatly_and_place_it_aside",
+      "name": "Fold the towel neatly and place it aside",
+      "points": 100,
+      "order": 1,
+      "description": "Fold the towel neatly and place it aside",
+      "hints": {
+        "heuristic": "phase_progress"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "task": "G1_Dex1_PlugCharger",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "position_the_power_strip_properly_and_plug_the_p",
+      "name": "Position the power strip properly and plug the plug into the first socket",
+      "points": 20,
+      "order": 1,
+      "description": "Position the power strip properly and plug the plug into the first socket",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "straighten_the_power_strip_and_insert_the_plug_i",
+      "name": "Straighten the power strip and insert the plug into the first jack",
+      "points": 20,
+      "order": 2,
+      "description": "Straighten the power strip and insert the plug into the first jack",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "adjust_the_power_strip_well_and_put_the_plug_in_",
+      "name": "Adjust the power strip well and put the plug in the first socket",
+      "points": 20,
+      "order": 3,
+      "description": "Adjust the power strip well and put the plug in the first socket",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "align_the_power_strip_correctly_and_plug_into_th",
+      "name": "Align the power strip correctly and plug into the first outlet",
+      "points": 20,
+      "order": 4,
+      "description": "Align the power strip correctly and plug into the first outlet",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "set_the_power_strip_straight_and_insert_plug_int",
+      "name": "Set the power strip straight and insert plug into first socket",
+      "points": 20,
+      "order": 5,
+      "description": "Set the power strip straight and insert plug into first socket",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

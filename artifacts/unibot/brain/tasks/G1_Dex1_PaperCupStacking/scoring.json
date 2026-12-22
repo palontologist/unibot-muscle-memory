@@ -1,0 +1,38 @@
+{
+  "task": "G1_Dex1_PaperCupStacking",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "place_paper_cup_1_in_the_middle",
+      "name": "Place paper cup 1 in the middle",
+      "points": 34,
+      "order": 1,
+      "description": "Place paper cup 1 in the middle",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "place_paper_cup_2_next_to_cup_1",
+      "name": "Place paper cup 2 next to cup 1",
+      "points": 33,
+      "order": 2,
+      "description": "Place paper cup 2 next to cup 1",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "place_paper_cup_3_on_top_of_cups_1_and_2",
+      "name": "Place paper cup 3 on top of cups 1 and 2",
+      "points": 33,
+      "order": 3,
+      "description": "Place paper cup 3 on top of cups 1 and 2",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

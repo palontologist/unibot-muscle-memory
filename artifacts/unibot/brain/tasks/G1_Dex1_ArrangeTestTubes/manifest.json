@@ -1,0 +1,89 @@
+{
+  "task": "G1_Dex1_ArrangeTestTubes",
+  "phrases": [
+    "Place the test tubes neatly back into the test tube rack.",
+    "Put test tubes tidily back on the tube rack.",
+    "Set test tubes neatly into the test tube holder again.",
+    "Lay test tubes orderly back to the test tube rack.",
+    "Return test tubes neatly into their rack.",
+    "Place the test tubes neatly back into the test tube rack",
+    "ArrangeTestTubes",
+    "Pick up test tube 1 and return it to its designated spot in the rack",
+    "Pick up test tube 2 and return it to its designated spot in the rack",
+    "Pick up test tube 3 and return it to its designated spot in the rack"
+  ],
+  "total_frames": 535169,
+  "total_episodes": 1004,
+  "grasp_cycles": 2113,
+  "cycles_per_episode": 2.1,
+  "dominant_hand": "none",
+  "hand_tally": {
+    "none": 1003,
+    "left": 1
+  },
+  "segment_methods": {
+    "contact": 1,
+    "percentile": 1003,
+    "thirds": 0
+  },
+  "calibration": {
+    "close_cmd_max": 0.5,
+    "gap_on": 0.15,
+    "left_held_width": 0.1467,
+    "left_held_width_iqr": 0.0,
+    "left_width_repeatable": true,
+    "right_held_width": null,
+    "right_held_width_iqr": null,
+    "right_width_repeatable": false
+  },
+  "phases": [
+    {
+      "id": 0,
+      "name": "phase0_approach",
+      "sign_in": "PRE_CONTACT",
+      "sign_out": "CONTACT_VERIFIED",
+      "engram_file": "phase0_approach.pt",
+      "uses_vision": true,
+      "frames": 273137,
+      "description": "Aim and reach toward the target until gripper contact is verified. Uses the camera to localize the object.",
+      "metrics": {
+        "samples": 67244,
+        "val_huber": 0.06666,
+        "val_mae_rad": 0.12734,
+        "size_kb": 337.6
+      }
+    },
+    {
+      "id": 1,
+      "name": "phase1_grasp_and_lift",
+      "sign_in": "CONTACT_VERIFIED",
+      "sign_out": "PLACE_AND_RELEASE",
+      "engram_file": "phase1_grasp_and_lift.pt",
+      "uses_vision": true,
+      "frames": 172981,
+      "description": "Hold the verified object width, lift, and transport; opens the jaws at the end of the transport (the release command that triggers Phase 2).",
+      "metrics": {
+        "samples": 43608,
+        "val_huber": 0.06128,
+        "val_mae_rad": 0.12017,
+        "size_kb": 337.8
+      }
+    },
+    {
+      "id": 2,
+      "name": "phase2_place_and_release",
+      "sign_in": "PLACE_AND_RELEASE",
+      "sign_out": "DONE",
+      "engram_file": "phase2_place_and_release.pt",
+      "uses_vision": true,
+      "frames": 89051,
+      "description": "Release, retract, and complete; the router re-arms Phase 0 after a dwell timeout for the next sub-pick.",
+      "metrics": {
+        "samples": 21557,
+        "val_huber": 0.12518,
+        "val_mae_rad": 0.17704,
+        "size_kb": 338.0
+      }
+    }
+  ]
+}

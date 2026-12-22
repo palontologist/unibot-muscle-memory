@@ -1,0 +1,25 @@
+{
+  "task": "G1_Dex1_PackPhone",
+  "robot": "unitree_g1_dex1",
+  "setup": "tabletop",
+  "embodiment": {
+    "notes": "PackPhone setup context for embodied reflex execution. Use as a base config; tighten limits per live rig (mounting, headroom, reachable workspace).",
+    "headroom_limited": true,
+    "workspace_hint": "Tabletop manipulation around phone/box/tray region; prefer minimal necessary motion and respect rig limits.",
+    "active_tools": ["left_arm", "right_arm", "left_gripper", "right_gripper", "camera"]
+  },
+  "constraints": {
+    "action_min": null,
+    "action_max": null,
+    "safety": "If action_min/action_max are provided (16 values: 7 left arm, 7 right arm, left grip, right grip), router clamps commanded actions to these bounds."
+  },
+  "coordination": {
+    "reflex_first": true,
+    "vision_as_support": true,
+    "phases": {
+      "0": "approach/aim (vision helps localization)",
+      "1": "grasp/lift/transport (reflex; vision may support)",
+      "2": "place/release/retract (reflex; vision may support)"
+    }
+  }
+}

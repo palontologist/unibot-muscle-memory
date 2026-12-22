@@ -1,0 +1,38 @@
+{
+  "task": "G1_Dex1_StackBowls",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "place_bowl_1_in_the_middle",
+      "name": "Place bowl 1 in the middle",
+      "points": 34,
+      "order": 1,
+      "description": "Place bowl 1 in the middle",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "stack_bowl_2_onto_bowl_1",
+      "name": "Stack bowl 2 onto bowl 1",
+      "points": 33,
+      "order": 2,
+      "description": "Stack bowl 2 onto bowl 1",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "stack_bowl_3_onto_bowl_2",
+      "name": "Stack bowl 3 onto bowl 2",
+      "points": 33,
+      "order": 3,
+      "description": "Stack bowl 3 onto bowl 2",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

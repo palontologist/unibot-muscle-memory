@@ -1,0 +1,18 @@
+{
+  "task": "G1_Dex1_StorePaddle",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "put_the_table_tennis_paddle_into_its_case_and_zi",
+      "name": "Put the table tennis paddle into its case and zip it up",
+      "points": 100,
+      "order": 1,
+      "description": "Put the table tennis paddle into its case and zip it up",
+      "hints": {
+        "heuristic": "phase_progress"
+      }
+    }
+  ]
+}

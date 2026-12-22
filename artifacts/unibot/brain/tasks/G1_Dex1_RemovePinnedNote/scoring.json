@@ -1,0 +1,68 @@
+{
+  "task": "G1_Dex1_RemovePinnedNote",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "remove_the_note_that_is_pinned_to_the_board_with",
+      "name": "Remove the note that is pinned to the board with push pins",
+      "points": 17,
+      "order": 1,
+      "description": "Remove the note that is pinned to the board with push pins",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "take_down_the_push_pinned_note_from_the_board",
+      "name": "Take down the push-pinned note from the board",
+      "points": 17,
+      "order": 2,
+      "description": "Take down the push-pinned note from the board",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "detach_the_note_fixed_by_push_pins_off_the_board",
+      "name": "Detach the note fixed by push pins off the board",
+      "points": 17,
+      "order": 3,
+      "description": "Detach the note fixed by push pins off the board",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "pull_the_pinned_note_away_from_the_board_surface",
+      "name": "Pull the pinned note away from the board surface",
+      "points": 17,
+      "order": 4,
+      "description": "Pull the pinned note away from the board surface",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "pull_out_all_the_push_pins_and_place_them_into_t",
+      "name": "Pull out all the push pins and place them into the storage box",
+      "points": 16,
+      "order": 5,
+      "description": "Pull out all the push pins and place them into the storage box",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "put_the_note_back_into_the_storage_box",
+      "name": "Put the note back into the storage box",
+      "points": 16,
+      "order": 6,
+      "description": "Put the note back into the storage box",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

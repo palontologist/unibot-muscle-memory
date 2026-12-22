@@ -1,0 +1,88 @@
+{
+  "task": "G1_Dex1_PourOutMedicine",
+  "phrases": [
+    "Unscrew the bottle cap and pour the medicine from the bottle into the container.",
+    "Twist off the cap and pour medicine from bottle into the box.",
+    "Remove the bottle lid and empty medicine into the container.",
+    "Uncap the bottle and pour its medicine into the box.",
+    "Twist open the cap and transfer medicine to the container.",
+    "Unscrew the bottle cap and pour the medicine from the bottle into the container",
+    "PourOutMedicine",
+    "Open the pill bottle cap",
+    "Pour out the medicine"
+  ],
+  "total_frames": 640970,
+  "total_episodes": 979,
+  "grasp_cycles": 989,
+  "cycles_per_episode": 1.01,
+  "dominant_hand": "none",
+  "hand_tally": {
+    "none": 977,
+    "right": 2
+  },
+  "segment_methods": {
+    "contact": 2,
+    "percentile": 977,
+    "thirds": 0
+  },
+  "calibration": {
+    "close_cmd_max": 0.5,
+    "gap_on": 0.15,
+    "left_held_width": null,
+    "left_held_width_iqr": null,
+    "left_width_repeatable": false,
+    "right_held_width": 0.4994,
+    "right_held_width_iqr": 0.0355,
+    "right_width_repeatable": true
+  },
+  "phases": [
+    {
+      "id": 0,
+      "name": "phase0_approach",
+      "sign_in": "PRE_CONTACT",
+      "sign_out": "CONTACT_VERIFIED",
+      "engram_file": "phase0_approach.pt",
+      "uses_vision": true,
+      "frames": 99432,
+      "description": "Aim and reach toward the target until gripper contact is verified. Uses the camera to localize the object.",
+      "metrics": {
+        "samples": 23628,
+        "val_huber": 0.25105,
+        "val_mae_rad": 0.16684,
+        "size_kb": 334.0
+      }
+    },
+    {
+      "id": 1,
+      "name": "phase1_grasp_and_lift",
+      "sign_in": "CONTACT_VERIFIED",
+      "sign_out": "PLACE_AND_RELEASE",
+      "engram_file": "phase1_grasp_and_lift.pt",
+      "uses_vision": true,
+      "frames": 500756,
+      "description": "Hold the verified object width, lift, and transport; opens the jaws at the end of the transport (the release command that triggers Phase 2).",
+      "metrics": {
+        "samples": 125543,
+        "val_huber": 0.05452,
+        "val_mae_rad": 0.07396,
+        "size_kb": 334.2
+      }
+    },
+    {
+      "id": 2,
+      "name": "phase2_place_and_release",
+      "sign_in": "PLACE_AND_RELEASE",
+      "sign_out": "DONE",
+      "engram_file": "phase2_place_and_release.pt",
+      "uses_vision": true,
+      "frames": 40782,
+      "description": "Release, retract, and complete; the router re-arms Phase 0 after a dwell timeout for the next sub-pick.",
+      "metrics": {
+        "samples": 9855,
+        "val_huber": 0.41625,
+        "val_mae_rad": 0.23147,
+        "size_kb": 334.5
+      }
+    }
+  ]
+}

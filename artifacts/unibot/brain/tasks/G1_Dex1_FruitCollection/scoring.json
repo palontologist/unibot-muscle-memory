@@ -1,0 +1,28 @@
+{
+  "task": "G1_Dex1_FruitCollection",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "grab_fruit_1_and_put_it_into_the_basket",
+      "name": "Grab fruit 1 and put it into the basket",
+      "points": 50,
+      "order": 1,
+      "description": "Grab fruit 1 and put it into the basket",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "grab_fruit_2_and_put_it_into_the_basket",
+      "name": "Grab fruit 2 and put it into the basket",
+      "points": 50,
+      "order": 2,
+      "description": "Grab fruit 2 and put it into the basket",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

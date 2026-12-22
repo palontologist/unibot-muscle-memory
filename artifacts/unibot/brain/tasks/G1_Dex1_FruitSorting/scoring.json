@@ -1,0 +1,38 @@
+{
+  "task": "G1_Dex1_FruitSorting",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "grab_fruit_1_and_place_it_onto_the_plate_with_th",
+      "name": "Grab fruit 1 and place it onto the plate with the matching color",
+      "points": 34,
+      "order": 1,
+      "description": "Grab fruit 1 and place it onto the plate with the matching color",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "grab_fruit_2_and_place_it_onto_the_plate_with_th",
+      "name": "Grab fruit 2 and place it onto the plate with the matching color",
+      "points": 33,
+      "order": 2,
+      "description": "Grab fruit 2 and place it onto the plate with the matching color",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "grab_fruit_3_and_place_it_onto_the_plate_with_th",
+      "name": "Grab fruit 3 and place it onto the plate with the matching color",
+      "points": 33,
+      "order": 3,
+      "description": "Grab fruit 3 and place it onto the plate with the matching color",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

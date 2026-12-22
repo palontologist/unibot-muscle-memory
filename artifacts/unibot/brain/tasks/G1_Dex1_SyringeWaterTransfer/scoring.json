@@ -1,0 +1,48 @@
+{
+  "task": "G1_Dex1_SyringeWaterTransfer",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "transfer_water_from_the_large_cup_to_the_small_c",
+      "name": "Transfer water from the large cup to the small cup using a syringe",
+      "points": 25,
+      "order": 1,
+      "description": "Transfer water from the large cup to the small cup using a syringe",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "draw_water_from_the_large_cup_with_the_syringe_a",
+      "name": "Draw water from the large cup with the syringe and inject it into the small cup",
+      "points": 25,
+      "order": 2,
+      "description": "Draw water from the large cup with the syringe and inject it into the small cup",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "move_the_water_from_the_large_cup_to_the_small_c",
+      "name": "Move the water from the large cup to the small cup by using a syringe",
+      "points": 25,
+      "order": 3,
+      "description": "Move the water from the large cup to the small cup by using a syringe",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "draw_water_from_the_large_cup_using_the_syringe",
+      "name": "Draw water from the large cup using the syringe",
+      "points": 25,
+      "order": 4,
+      "description": "Draw water from the large cup using the syringe",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

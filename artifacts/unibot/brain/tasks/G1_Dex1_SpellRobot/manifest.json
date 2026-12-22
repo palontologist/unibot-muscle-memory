@@ -1,0 +1,91 @@
+{
+  "task": "G1_Dex1_SpellRobot",
+  "phrases": [
+    "Arrange the letter blocks to spell \"robot\".",
+    "Line letter blocks up to form the word robot.",
+    "Set letter tiles in order to spell robot.",
+    "Lay letter blocks sequentially to write robot.",
+    "Organize letter cubes to make the spelling robot.",
+    "Arrange the letter blocks to spell \"robot\"",
+    "SpellRobot",
+    "Grab the spelling board",
+    "Place letter b onto the board",
+    "Place letter o onto the board",
+    "Place letter t onto the board"
+  ],
+  "total_frames": 951972,
+  "total_episodes": 1018,
+  "grasp_cycles": 5335,
+  "cycles_per_episode": 5.24,
+  "dominant_hand": "none",
+  "hand_tally": {
+    "none": 975,
+    "right": 33,
+    "left": 10
+  },
+  "segment_methods": {
+    "contact": 43,
+    "percentile": 975,
+    "thirds": 0
+  },
+  "calibration": {
+    "close_cmd_max": 0.5,
+    "gap_on": 0.15,
+    "left_held_width": 0.9573,
+    "left_held_width_iqr": 0.03,
+    "left_width_repeatable": true,
+    "right_held_width": 0.2515,
+    "right_held_width_iqr": 0.2422,
+    "right_width_repeatable": false
+  },
+  "phases": [
+    {
+      "id": 0,
+      "name": "phase0_approach",
+      "sign_in": "PRE_CONTACT",
+      "sign_out": "CONTACT_VERIFIED",
+      "engram_file": "phase0_approach.pt",
+      "uses_vision": true,
+      "frames": 480374,
+      "description": "Aim and reach toward the target until gripper contact is verified. Uses the camera to localize the object.",
+      "metrics": {
+        "samples": 119005,
+        "val_huber": 0.0434,
+        "val_mae_rad": 0.07216,
+        "size_kb": 337.5
+      }
+    },
+    {
+      "id": 1,
+      "name": "phase1_grasp_and_lift",
+      "sign_in": "CONTACT_VERIFIED",
+      "sign_out": "PLACE_AND_RELEASE",
+      "engram_file": "phase1_grasp_and_lift.pt",
+      "uses_vision": true,
+      "frames": 258330,
+      "description": "Hold the verified object width, lift, and transport; opens the jaws at the end of the transport (the release command that triggers Phase 2).",
+      "metrics": {
+        "samples": 64917,
+        "val_huber": 0.02437,
+        "val_mae_rad": 0.05347,
+        "size_kb": 337.8
+      }
+    },
+    {
+      "id": 2,
+      "name": "phase2_place_and_release",
+      "sign_in": "PLACE_AND_RELEASE",
+      "sign_out": "DONE",
+      "engram_file": "phase2_place_and_release.pt",
+      "uses_vision": true,
+      "frames": 213268,
+      "description": "Release, retract, and complete; the router re-arms Phase 0 after a dwell timeout for the next sub-pick.",
+      "metrics": {
+        "samples": 52725,
+        "val_huber": 0.0351,
+        "val_mae_rad": 0.07068,
+        "size_kb": 338.0
+      }
+    }
+  ]
+}

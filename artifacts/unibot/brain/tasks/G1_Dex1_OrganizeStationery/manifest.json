@@ -1,0 +1,92 @@
+{
+  "task": "G1_Dex1_OrganizeStationery",
+  "phrases": [
+    "Put the stationery into the pencil case.",
+    "Place all stationery inside the pencil case.",
+    "Set stationery items into the pencil box.",
+    "Lay stationery into the pencil case.",
+    "Store stationery inside the pencil case.",
+    "Put the stationery into the pencil case",
+    "OrganizeStationery",
+    "Straighten the pencil case",
+    "Put stationery 1 into the case",
+    "Put stationery 2 into the case",
+    "Put stationery 3 into the case",
+    "Close the pencil case"
+  ],
+  "total_frames": 738414,
+  "total_episodes": 1028,
+  "grasp_cycles": 2174,
+  "cycles_per_episode": 2.11,
+  "dominant_hand": "right",
+  "hand_tally": {
+    "none": 13,
+    "left": 468,
+    "right": 547
+  },
+  "segment_methods": {
+    "contact": 1015,
+    "percentile": 13,
+    "thirds": 0
+  },
+  "calibration": {
+    "close_cmd_max": 0.5,
+    "gap_on": 0.15,
+    "left_held_width": 0.5693,
+    "left_held_width_iqr": 0.557,
+    "left_width_repeatable": false,
+    "right_held_width": 0.6753,
+    "right_held_width_iqr": 0.1578,
+    "right_width_repeatable": false
+  },
+  "phases": [
+    {
+      "id": 0,
+      "name": "phase0_approach",
+      "sign_in": "PRE_CONTACT",
+      "sign_out": "CONTACT_VERIFIED",
+      "engram_file": "phase0_approach.pt",
+      "uses_vision": true,
+      "frames": 541121,
+      "description": "Aim and reach toward the target until gripper contact is verified. Uses the camera to localize the object.",
+      "metrics": {
+        "samples": 133137,
+        "val_huber": 0.05767,
+        "val_mae_rad": 0.10627,
+        "size_kb": 337.6
+      }
+    },
+    {
+      "id": 1,
+      "name": "phase1_grasp_and_lift",
+      "sign_in": "CONTACT_VERIFIED",
+      "sign_out": "PLACE_AND_RELEASE",
+      "engram_file": "phase1_grasp_and_lift.pt",
+      "uses_vision": false,
+      "frames": 100096,
+      "description": "Hold the verified object width, lift, and transport; opens the jaws at the end of the transport (the release command that triggers Phase 2).",
+      "metrics": {
+        "samples": 25399,
+        "val_huber": 0.18197,
+        "val_mae_rad": 0.1933,
+        "size_kb": 232.2
+      }
+    },
+    {
+      "id": 2,
+      "name": "phase2_place_and_release",
+      "sign_in": "PLACE_AND_RELEASE",
+      "sign_out": "DONE",
+      "engram_file": "phase2_place_and_release.pt",
+      "uses_vision": false,
+      "frames": 97197,
+      "description": "Release, retract, and complete; the router re-arms Phase 0 after a dwell timeout for the next sub-pick.",
+      "metrics": {
+        "samples": 24756,
+        "val_huber": 0.28545,
+        "val_mae_rad": 0.28871,
+        "size_kb": 232.3
+      }
+    }
+  ]
+}

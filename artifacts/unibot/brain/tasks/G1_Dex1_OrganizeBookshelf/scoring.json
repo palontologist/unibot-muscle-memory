@@ -1,0 +1,18 @@
+{
+  "task": "G1_Dex1_OrganizeBookshelf",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "put_the_top_book_onto_the_bookshelf",
+      "name": "Put the top book onto the bookshelf",
+      "points": 100,
+      "order": 1,
+      "description": "Put the top book onto the bookshelf",
+      "hints": {
+        "heuristic": "phase_progress"
+      }
+    }
+  ]
+}

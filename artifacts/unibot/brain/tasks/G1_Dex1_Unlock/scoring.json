@@ -1,0 +1,48 @@
+{
+  "task": "G1_Dex1_Unlock",
+  "total_points": 100,
+  "inferred": true,
+  "note": "Stages/points inferred from task phrases/manifests (official evaluator breakdown not found in repo). Update points/criteria if official scoring is available.",
+  "stages": [
+    {
+      "id": "unlock_the_lock_using_the_key",
+      "name": "Unlock the lock using the key",
+      "points": 25,
+      "order": 1,
+      "description": "Unlock the lock using the key",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "open_the_lock_with_a_key",
+      "name": "Open the lock with a key",
+      "points": 25,
+      "order": 2,
+      "description": "Open the lock with a key",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "pick_up_the_lock",
+      "name": "Pick up the lock",
+      "points": 25,
+      "order": 3,
+      "description": "Pick up the lock",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    },
+    {
+      "id": "flip_the_metal_ring",
+      "name": "Flip the metal ring",
+      "points": 25,
+      "order": 4,
+      "description": "Flip the metal ring",
+      "hints": {
+        "heuristic": "cycle_release"
+      }
+    }
+  ]
+}

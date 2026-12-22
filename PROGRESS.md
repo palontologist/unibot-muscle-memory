@@ -54,7 +54,8 @@ This repository now mirrors the released runtime alongside the legacy `policy/` 
 - `scripts/` — audit, colour detector, monitor, live video/archive tools
 - `docs/supervisor-audit-20261222.md` — 32-task audit
 - `results/` — T06 live capture evidence
-- HF model repo (same runtime + weights + model card): https://huggingface.co/palontologist/found34-muscle-memory
+- HF model repo (same runtime + weights + model card): https://huggingface.co/palontologist/found34-muscle-memory (mirror: https://huggingface.co/21givenchy/found34-muscle-memory)
+- HF live-flight dataset (31 episodes, frames + telemetry + MCAP + tools): https://huggingface.co/datasets/palontologist/found34-unibot-live-flights (mirror: https://huggingface.co/datasets/21givenchy/found34-unibot-live-flights)
 
 ## Next (highest leverage toward the 32-task score)
 

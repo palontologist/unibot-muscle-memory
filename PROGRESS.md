@@ -57,6 +57,10 @@ This repository now mirrors the released runtime alongside the legacy `policy/` 
 - HF model repo (same runtime + weights + model card): https://huggingface.co/palontologist/found34-muscle-memory (mirror: https://huggingface.co/21givenchy/found34-muscle-memory)
 - HF live-flight dataset (31 episodes, frames + telemetry + MCAP + tools): https://huggingface.co/datasets/palontologist/found34-unibot-live-flights (mirror: https://huggingface.co/datasets/21givenchy/found34-unibot-live-flights)
 
+## New project: found34-signs (SpeechSign → Muscle Memory → Robot)
+
+Real-world test of the found 34 instinct layer: speech → sign-language pose (sign-mt `.pose`: body + both hands, 25 fps) → G1 upper-body joint engrams → robot. Repo: https://github.com/palontologist/found34-signs. See its README/docs for pipeline, constraints (1-DOF grippers, no non-manual markers), and roadmap.
+
 ## Next (highest leverage toward the 32-task score)
 
 1. Retrain the percentile-labelled tasks with real contact-event segmentation; more epochs + ≥128px vision for phase 1/2.
